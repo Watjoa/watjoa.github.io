@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 29
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-29.qmd) · **Nederlands**
+
+:::
+
+Schmitz, M., Luminet, O., Klein, O., Morbée, S., Van den Bergh, O., Van Oost, P., Waterschoot, J., Yzerbyt, V., & Vansteenkiste, M. (2022). Predicting vaccine uptake during COVID-19 crisis: A motivational approach. *Vaccine, 40(2)*, 288-297.
+
+[DOI](https://doi.org/10.1016/j.vaccine.2021.11.068)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

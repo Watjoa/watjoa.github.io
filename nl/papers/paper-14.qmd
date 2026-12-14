@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 14
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-14.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Morbée, S., Yzerbyt, V., Van Oost, P., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., & Vansteenkiste, M. (2024). Why Motivation for Adhering to COVID-19 Measures Matters: Investigating Time-Lagged Associations with Epidemiological Indicators. *Motivation Science, 10(4)*, 366–378.
+
+[DOI](https://doi.org/10.1037/mot0000346)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

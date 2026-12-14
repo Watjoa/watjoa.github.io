@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 19
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-19.qmd) · **Nederlands**
+
+:::
+
+Morbée, S., Waterschoot, J., De Muynck, G. J., Haerens, L., Soenens, B., & Vansteenkiste, M. (2023). Identifying profiles of parental (de) motivating behaviors in youth sports: A multi-informant approach. *Motivation and Emotion, 47(6)*, 990-1006.
+
+[DOI](https://doi.org/10.1007/s11031-023-10040-3)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatie in ontwikkeling en relaties](../projects/development/open.qmd).

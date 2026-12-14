@@ -1,0 +1,11 @@
+---
+title: Blog
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](nl/blog.qmd)
+
+:::
+
+Reflections on motivation, democracy, societal conditions and research methods. New posts will appear here; no posts have been published yet.

@@ -1,0 +1,46 @@
+---
+title: Open science — Self-motivation and emotion regulation
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../../nl/projects/self-motivation/open.qmd)
+
+:::
+
+[Back to project](index.qmd)
+
+How people sustain motivation and integrate emotions during challenging or boring activities.
+
+This is a public project record. Unavailable files are marked explicitly; no actual data or analysis is implied.
+
+## Protocol and preregistration
+
+Not yet publicly available on this website.
+
+## Questionnaires and materials
+
+Not yet publicly available on this website.
+
+## Data and codebook
+
+Not yet publicly available on this website.
+
+## R code and reproducibility
+
+Not yet publicly available on this website.
+
+## Preprints and results
+
+Not yet publicly available on this website.
+
+## Preview and download
+
+[Illustrative R script using simulated data](../../downloads/example-analysis.R). Not a project finding.
+
+```r
+set.seed(42)
+x <- rnorm(100)
+y <- 0.4*x + rnorm(100)
+summary(lm(y ~ x))
+```

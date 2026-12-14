@@ -1,0 +1,105 @@
+---
+title: Joachim Waterschoot
+lang: nl
+toc: false
+---
+
+::: {.language}
+[English](../index.qmd) · **Nederlands**
+
+:::
+
+::: {.hero}
+::: {.eyebrow}
+Postdoctoraal onderzoeker · Universiteit Gent · België
+:::
+## Hoe samenlevingen de menselijke psychologie vormgeven — en omgekeerd
+
+Ik ben Joachim Waterschoot, motivatiepsycholoog. Ik onderzoek de wederkerige relatie tussen maatschappelijke systemen en menselijk floreren. Mijn werk verbindt motivatiepsychologie, sociale, culturele en politieke psychologie vanuit de zelfdeterminatietheorie.
+
+[Mijn onderzoek](research.qmd){.btn .btn-primary} [Publicaties](publications.qmd){.btn .btn-outline-primary} [Open wetenschap](#open-science){.btn .btn-outline-primary}
+
+[Google Scholar](https://scholar.google.com/citations?user=F-fOgBoAAAAJ) · [ORCID](https://orcid.org/0000-0003-0845-9310) · [GitHub](https://github.com/Watjoa) · [OSF](https://osf.io/user/8ym56)
+:::
+## Visie
+Ik streef naar een samenleving waarin instellingen, beleid en gemeenschappen psychologische basisbehoeften ondersteunen in plaats van ondermijnen, zodat individuen en samenlevingen samen kunnen floreren.
+
+## Missie
+Mijn missie is de psychologische mechanismen bloot te leggen waarmee maatschappelijke structuren individueel en collectief functioneren beïnvloeden, en te begrijpen hoe mensen reageren op veranderende en bedreigende omstandigheden. Ik combineer internationale samenwerking, longitudinaal en experimenteel onderzoek en kwantitatieve methoden om theorie en beleid te informeren.
+
+## Academisch traject
+| Jaar | Mijlpaal |
+|---|---|
+| 2026 | BOF-postdoctoraal onderzoeker, UGent |
+| 2023 | BELSPO-postdoctoraal onderzoeker; doctoraat in de ontwikkelings- en motivatiepsychologie |
+| 2020 | Master Statistical Data Analysis |
+| 2017 | Master theoretische en experimentele psychologie; start doctoraat |
+
+## Internationale ervaring
+- **Trondheim, Noorwegen (2022):** Norwegian University of Science and Technology, statistische workshops op uitnodiging van Jolene Van der Kaap-Deeder.
+- **Sydney, Australië (2024):** Institute for Positive Psychology and Education, Australian Catholic University, op uitnodiging van Richard Ryan; FWO-beurs voor lang verblijf.
+- **Internationale samenwerking:** coördinatie van het Global ABC Project en deelname aan crossnationale onderzoeksnetwerken.
+- **Geplande verblijven volgens het cv:** Aalto University (Finland) en Pontifical Catholic University of Peru (Lima); uitvoering niet bevestigd.
+
+## Erkenning
+Onderscheiding voor wetenschapscommunicatie van de KVAB en de Jonge Academie (2021), twee erkenningen voor top-10 meest geciteerde artikelen (2025), FWO-reis- en verblijfsbeurzen.
+
+## Ontdek mijn werk
+
+::: {.tiles}
+::: {.tile}
+### [Global ABC Project](projects/global-abc/index.qmd)
+
+Lopend internationaal samenwerkingsproject
+
+Hoe democratische omstandigheden en maatschappelijke dreigingen samenhangen met psychologische behoeften, mentale gezondheid en bestuursvoorkeuren.
+:::
+::: {.tile}
+### [Pervasive Environments Theory](projects/pet/index.qmd)
+
+Theorieontwikkeling
+
+Een theoretisch kader in ontwikkeling over hoe alomtegenwoordige maatschappelijke omgevingen het psychologisch functioneren beïnvloeden.
+:::
+::: {.tile}
+### [Motivatiebarometer](projects/motivation-barometer/index.qmd)
+
+Longitudinaal onderzoek en opvolging
+
+Motivatie, risicoperceptie, psychologische behoeften en mentale gezondheid tijdens en na COVID-19.
+:::
+::: {.tile}
+### [Zelfmotivatie en emotieregulatie](projects/self-motivation/index.qmd)
+
+Onderzoekslijn
+
+Hoe mensen hun motivatie behouden en emoties integreren bij uitdagende of saaie activiteiten.
+:::
+::: {.tile}
+### [THRIVE](projects/thrive/index.qmd)
+
+Samenwerkingsproject / afrondingsfase
+
+Onderzoek en disseminatie binnen het BELSPO-project THRIVE.
+:::
+::: {.tile}
+### [Democratie en menselijk floreren](projects/democracy/index.qmd)
+
+Onderzoekslijn
+
+Crossnationaal en experimenteel onderzoek naar politieke systemen, autonomie, legitimiteit en welzijn.
+:::
+::: {.tile}
+### [Motivatie in ontwikkeling en relaties](projects/development/index.qmd)
+
+Onderzoekslijn
+
+Behoefteondersteuning, opvoeding, onderwijs, sport en interpersoonlijke contexten.
+:::
+:::
+
+## Open wetenschap {#open-science}
+
+Ik streef naar transparant, toegankelijk en reproduceerbaar onderzoek. Bij mijn publicaties en onderzoeksprojecten vind je onderzoeksmaterialen, R-syntax, preregistraties, informatie over datatoegang en preprints, voor zover deze verantwoord gedeeld kunnen worden.
+
+[Bekijk publicatiefiches](publications.qmd) · [Onderzoeksprojecten](research.qmd) · [Preprints](preprints.qmd) · [OSF](https://osf.io/user/8ym56)

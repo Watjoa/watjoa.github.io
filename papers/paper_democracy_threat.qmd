@@ -1,0 +1,1418 @@
+---
+title: "Supplementary Materials"
+subtitle: "Statistical Analyses and R Syntax"
+lang: en
+
+format:
+  html:
+    toc: true
+    toc-title: "Contents"
+    toc-depth: 3
+    toc-location: left
+    number-sections: true
+    code-copy: true
+    code-fold: false
+    code-overflow: scroll
+    code-line-numbers: true
+    highlight-style: github
+    format-links: true
+    smooth-scroll: true
+
+  pdf:
+    output-file: Supplementary_Materials.pdf
+    documentclass: article
+    pdf-engine: xelatex
+
+    # Page layout
+    papersize: a4
+    geometry:
+      - top=2.5cm
+      - bottom=2.5cm
+      - left=2cm
+      - right=2cm
+      - headheight=15pt
+
+    # Typography
+    fontsize: 11pt
+    mainfont: "Times New Roman"
+    sansfont: "Helvetica"
+    monofont: "Menlo"
+    linestretch: 1.15
+
+    # Table of contents
+    toc: true
+    toc-title: "Table of contents"
+    toc-depth: 2
+    number-sections: true
+    number-depth: 3
+
+    # Colours
+    colorlinks: true
+    linkcolor: blue
+    urlcolor: blue
+    highlight-style: github
+
+    # Additional formatting
+    include-in-header:
+      text: |
+        \usepackage{fvextra}
+        \usepackage{fancyhdr}
+        \usepackage{xcolor}
+
+        \definecolor{mutedgray}{HTML}{666666}
+
+        % Wrap long lines of R syntax
+        \fvset{
+          breaklines=true,
+          breakanywhere=true,
+          fontsize=\small,
+          breaksymbolleft={}
+        }
+
+        % Running header and footer
+        \pagestyle{fancy}
+        \fancyhf{}
+
+        \fancyhead[L]{
+          \small\color{mutedgray}
+          Supplementary Materials
+        }
+
+        \fancyhead[R]{
+          \small\color{mutedgray}
+          Statistical Analyses
+        }
+
+        \fancyfoot[C]{\small\thepage}
+
+        \renewcommand{\headrulewidth}{0.3pt}
+        \renewcommand{\footrulewidth}{0pt}
+
+        % Paragraph layout
+        \setlength{\parindent}{0pt}
+        \setlength{\parskip}{6pt}
+        \raggedbottom
+
+execute:
+  eval: false
+  echo: true
+  warning: false
+  message: false
+---
+
+This page documents the supplied R syntax for the vignette experiment on political regimes, societal threats and anticipated psychological need experiences.
+
+::: callout-note
+## Anonymous review materials
+
+The syntax is provided for inspection only. Code is not executed when this website is rendered; no statistical output is generated. The annotations describe the purpose of each section rather than its findings. The experimental analysis order and syntax are retained, with a relative dataset path.
+:::
+
+## Abstract
+
+***Aim.*** Societal threats may weaken citizens’ confidence in democratic governance. Drawing on Self-Determination Theory, this study examined whether anticipated satisfaction and frustration of basic psychological needs help to account for evaluations of democratic versus autocratic governance, and whether these evaluations depend on circumstances of societal threat and citizens’ democratic orientation.
+
+***Method.*** In an online vignette experiment, 5,120 adults (Mage = 55.85 years; 58% female) were randomly assigned to a neutral condition or one of five societal threat scenarios: war, terrorism, natural disaster, economic crisis, or virus outbreak. Participants evaluated both democratic and autocratic governmental responses in these circumstances in terms of anticipated autonomy, competence, and relatedness satisfaction and frustration, regime appropriateness, and anticipated safety.
+
+***Results.*** Democratic governance elicited substantially greater anticipated need satisfaction, lower need frustration, and higher appropriateness and safety ratings. Partly, anticipated need experiences statistically accounted for the perceived benefits on safety and appropriateness. Further, democracy’s perceived advantages were somewhat reduced but remained highly prevalent under conditions of threat, regardless of the type of threat. Finally, a stronger democratic orientation was associated with larger democratic advantages overall, but did not buffer their attenuation under threat.
+
+***Conclusion.*** Citizens’ evaluations of governance are linked to the psychological experiences they anticipate under democratic, relative to autocratic, regimes. Societal threat somewhat narrows democracy’s perceived advantages without cancelling, let alone reversing, them, while a stronger democratic orientation does not protect one against the reduced benefits of democratic regimes under crisis conditions.
+
+# Setup
+
+# Preliminary analyses
+
+## Randomization checks
+
+``` r
+## randomization check ----
+manovaR(df[,c("conditie","age","pol_orientation","financial_situation","ses",
+             "demo_values")],
+        stand=FALSE,tukey=TRUE)
+
+sjPlot::tab_xtab(df$conditie,df$gender.f)
+sjPlot::tab_xtab(df$conditie,df$education.f)
+```
+
+**Note.** Examines differences across assigned conditions in demographic characteristics and political attitudes using the supplied multivariate and cross-tabulation procedures.
+
+## Manipulation check
+
+``` r
+# manipulation check
+
+model <- lm(check_dreigingk ~ conditie + age + gender + ses + financial_situation + pol_orientation,data=df)
+
+anova(model)
+
+library(emmeans)
+emm <- emmeans(model, ~ conditie)
+summary(emm)
+pairs(emm, adjust = "tukey")
+```
+
+**Note.** Estimates an adjusted linear model
+
+# Repeated-measures data preparation
+
+## Long-format data and psychological need scores
+
+``` r
+# kijken of regime een rol speelt
+vars <- list(
+  exp_gepast = c('neutral_demo_gepast','neutral_auto_gepast'),
+  exp_AS = c('neutral_demo_AS','neutral_auto_AS'),
+  exp_CS = c('neutral_demo_CS','neutral_auto_CS'),
+  exp_RS = c('neutral_demo_RS','neutral_auto_RS'),
+  exp_AF = c('neutral_demo_AF','neutral_auto_AF'),
+  exp_CF = c('neutral_demo_CF','neutral_auto_CF'),
+  exp_RF = c('neutral_demo_RF','neutral_auto_RF'),
+  exp_safety = c('neutral_demo_veiligheid','neutral_auto_veiligheid')
+)
+df$ID <- 1:dim(df)[1]
+dflong <- reshape(data = df,
+                  idvar = "ID",
+                  varying = vars,
+                  direction="long",
+                  v.names = names(vars),
+                  sep="_")
+rownames(dflong) <- NULL
+dflong$regime <- as.factor(dflong$time)
+levels(dflong$regime) <- c('demo','auto')
+
+sjt.itemanalysis(dflong[,c("exp_AF","exp_CF","exp_RF")])
+
+dflong$exp_NS <- rowMeans(dflong[,c("exp_AS","exp_CS","exp_RS")],na.rm=TRUE)
+dflong$exp_NF <- rowMeans(dflong[,c("exp_AF","exp_CF","exp_RF")],na.rm=TRUE)
+
+dflong$check_dreiging.sc <- as.numeric(scale(dflong$check_dreiging))
+
+dflong$regime <- factor(dflong$regime,levels=c('auto','demo'))
+dflong$demo_values.c <- as.numeric(scale(dflong$demo_values))
+
+multicoR(dflong[,c('ID',"age","pol_orientation","financial_situation","ses",
+               "demo_values", "check_dreigingk", "exp_NS", "exp_NF",
+               "exp_gepast","exp_safety")])
+```
+
+**Note.** Reshapes the democratic and autocratic evaluations into repeated observations within participants. Computes anticipated need satisfaction and frustration and standardizes political-attitude scores.
+
+# Mixed-effects models
+
+## Anticipated need satisfaction
+
+``` r
+## 1. regime effect ----
+
+### NS ----
+model <- lmer(exp_NS ~ regime.c + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+model <- lmer(exp_NS ~ regime.c*conditie + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+result <- plot_interaction(
+  model,
+  x = "regime.c",
+  moderator = "conditie",
+  xlab = "Political regime",
+  x_labels = c(
+    "-1" = "Autocracy",
+    "1" = "Democracy"
+  ),
+  ylab = "Anticipated need satisfaction",
+  ylim = c(1, 5),
+  base_size = 12, 
+  y_breaks = seq(1, 5, by = 1),
+  legend_title = "Threat condition",
+  conf_level = .01,
+  digits = 2,
+  shapes = c(16, 17, 15, 18, 3, 4, 8),
+  point_size = 2
+)
+
+result$plot
+result$simple_slopes
+
+model <- lmer(exp_NS ~ regime.c*conditie*demo_values.c + age + gender + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+inteRplot(model,
+          pred = 'regime.c',
+          mod = 'demo_values.c',
+          outcome = 'Anticipated need satisfaction',
+          xaxis = 'Regime',
+          moderator = 'Democratic orientation',
+          miny = 1,
+          maxy = 5,
+          sd = 1,
+        densitylegend = FALSE,
+          xlabels=c('Autocracy','Democracy'))
+```
+
+**Note.** Estimates mixed-effects models for the regime effect, regime-by-condition interaction and moderation by democratic values; includes a participant-level random intercept.
+
+## Anticipated need frustration
+
+``` r
+### NF ----
+model <- lmer(exp_NF ~ regime.c + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+model <- lmer(exp_NF ~ regime.c*conditie + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+
+result <- plot_interaction(
+  model,
+  x = "regime.c",
+  moderator = "conditie",
+  xlab = "Political regime",
+  x_labels = c(
+    "-1" = "Autocracy",
+    "1" = "Democracy"
+  ),
+  ylab = "Anticipated need frustration",
+  ylim = c(1, 5),
+  base_size = 12, 
+  y_breaks = seq(1, 5, by = 1),
+  legend_title = "Threat condition",
+  conf_level = .01,
+  digits = 2,
+  shapes = c(16, 17, 15, 18, 3, 4, 8),
+  point_size = 2
+)
+
+result$plot
+result$simple_slopes
+
+model <- lmer(exp_NF ~ regime.c*conditie*demo_values.c + age + gender + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+```
+
+**Note.** Applies the corresponding mixed-effects model sequence to anticipated need frustration.
+
+## Regime appropriateness
+
+``` r
+### gepast ----
+model <- lmer(exp_gepast ~ regime.c + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+model <- lmer(exp_gepast ~ regime.c*conditie + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+result <- plot_interaction(
+  model,
+  x = "regime.c",
+  moderator = "conditie",
+  xlab = "Political regime",
+  x_labels = c(
+    "-1" = "Autocracy",
+    "1" = "Democracy"
+  ),
+  ylab = "Regime appropriateness",
+  ylim = c(1, 5),
+  base_size = 12, 
+  y_breaks = seq(1, 5, by = 1),
+  legend_title = "Threat condition",
+  conf_level = .01,
+  digits = 2,
+  shapes = c(16, 17, 15, 18, 3, 4, 8),
+  point_size = 2
+)
+
+result$plot
+result$simple_slopes
+```
+
+**Note.** Models perceived appropriateness of the political regime and its interaction with threat condition and democratic values.
+
+## Regime safety
+
+``` r
+### safety ----
+model <- lmer(exp_safety ~ regime.c*conditie + age + gender.f + ses + financial_situation + pol_orientation + (1|ID),data=dflong)
+lmer_flextable(model)
+
+result <- plot_interaction(
+  model,
+  x = "regime.c",
+  moderator = "conditie",
+  xlab = "Political regime",
+  x_labels = c(
+    "-1" = "Autocracy",
+    "1" = "Democracy"
+  ),
+  ylab = "Regime safety",
+  ylim = c(1, 5),
+  base_size = 12, 
+  y_breaks = seq(1, 5, by = 1),
+  legend_title = "Threat condition",
+  conf_level = .01,
+  digits = 2,
+  shapes = c(16, 17, 15, 18, 3, 4, 8),
+  point_size = 2
+)
+
+result$plot
+result$simple_slopes
+```
+
+**Note.** Models anticipated safety under each political regime, including interactions with condition and democratic values.
+
+# Mediation analyses
+
+## Multilevel mediation
+
+``` r
+model <- '
+level:1
+# Paths from regime to mediators
+exp_NS ~ a_NS*regime
+exp_NF ~ a_NF*regime
+
+# Paths from mediators to outcomes and direct effects
+exp_gepast ~ b_NS_gepast*exp_NS + b_NF_gepast*exp_NF + c_gepast*regime
+exp_safety ~ b_NS_safety*exp_NS + b_NF_safety*exp_NF + c_safety*regime
+
+exp_NS ~~ exp_NF
+exp_gepast ~~ exp_safety
+
+level:2
+exp_gepast + exp_safety + exp_NS + exp_NF ~ age + gender + ses + financial_situation + pol_orientation
+
+exp_NS ~~ exp_NF
+exp_gepast ~~ exp_safety
+
+# Indirect effects: regime -> exp_gepast
+ind_gepast_NS := a_NS*b_NS_gepast
+ind_gepast_NF := a_NF*b_NF_gepast
+
+# Indirect effects: regime -> exp_safety
+ind_safety_NS := a_NS*b_NS_safety
+ind_safety_NF := a_NF*b_NF_safety
+
+# Total effects: direct + both indirect effects
+total_gepast := c_gepast + a_NS*b_NS_gepast + a_NF*b_NF_gepast
+total_safety := c_safety + a_NS*b_NS_safety + a_NF*b_NF_safety
+'
+
+fit <- sem(
+  model,
+  data = dflong,
+  cluster = 'ID'
+)
+
+summary(fit, standardized = TRUE, fit.measures = TRUE, ci = TRUE)
+```
+
+**Note.** Estimates direct, specific indirect and total associations between political regime and appropriateness or safety through anticipated need satisfaction and frustration, with covariates at the between-person level.
+
+# Threat-specific contrasts
+
+## Reference conditions and factor ordering
+
+``` r
+## 2. regime X situation effect ----
+
+condition_order <- c(
+  "Neutral",
+  "Virus",
+  "Economy",
+  "Terror",
+  "Nature",
+  "War"
+)
+
+levels(dflong$regime) <- c('Autocracy','Democracy')
+
+dflong <- dflong %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order),
+    regime   = factor(regime)
+  )
+
+# Check the order
+levels(dflong$conditie)
+```
+
+**Note.** Sets the order of the threat conditions and labels the two political regimes for the subsequent comparisons.
+
+## Autonomy satisfaction: scenario contrasts
+
+``` r
+### NEEDSAT ----
+model <- lmer(
+  exp_AS ~ regime * conditie +
+    age + gender + ses + financial_situation +
+    pol_orientation +
+    (1 | ID),
+  data = dflong
+)
+performance::r2(model)
+anova(model)
+effectsize::eta_squared(model)
+emm_condition <- emmeans(
+  model,
+  ~ conditie | regime
+)
+
+plot_data <- as.data.frame(emm_condition) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order)
+  )
+
+neutral_comparisons <- contrast(
+  emm_condition,
+  method = list(
+    "Virus"   = c(-1, 1, 0, 0, 0, 0),
+    "Economy" = c(-1, 0, 1, 0, 0, 0),
+    "Terror"  = c(-1, 0, 0, 1, 0, 0),
+    "Nature"  = c(-1, 0, 0, 0, 1, 0),
+    "War"     = c(-1, 0, 0, 0, 0, 1)
+  ),
+  adjust = "tukey"
+)
+
+comparison_data <- as.data.frame(neutral_comparisons) %>%
+  dplyr::rename(
+    conditie = contrast,
+    difference_from_neutral = estimate
+  ) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order),
+    significance = case_when(
+      p.value < .001 ~ "***",
+      p.value < .010 ~ "**",
+      p.value < .050 ~ "*",
+      TRUE           ~ "ns"
+    )
+  )
+
+comparison_data
+
+plot_data <- plot_data %>%
+  left_join(
+    comparison_data %>%
+      select(
+        regime,
+        conditie,
+        difference_from_neutral,
+        p.value,
+        significance
+      ),
+    by = c("regime", "conditie")
+  ) %>%
+  mutate(
+    significance = if_else(
+      conditie == "Neutral",
+      "",
+      significance
+    )
+  )
+
+label_offset <- 0.06 * diff(range(
+  c(plot_data$asymp.LCL, plot_data$asymp.UCL),
+  na.rm = TRUE
+))
+
+plot_data <- plot_data %>%
+  mutate(
+    label_y = asymp.UCL + label_offset
+  )
+
+ggplot(
+  plot_data,
+  aes(
+    x = conditie,
+    y = emmean,
+    group = 1
+  )
+) +
+  
+  # Neutral reference line within each regime
+  geom_hline(
+    data = plot_data %>%
+      filter(conditie == "Neutral"),
+    aes(yintercept = emmean),
+    linetype = "dashed",
+    linewidth = 0.6,
+    colour = "grey55"
+  ) +
+  
+  geom_line(
+    linewidth = 1,
+    colour = "#34495E"
+  ) +
+  
+  geom_errorbar(
+    aes(
+      ymin = asymp.LCL,
+      ymax = asymp.UCL
+    ),
+    width = 0.12,
+    linewidth = 0.75,
+    colour = "#34495E"
+  ) +
+  
+  geom_point(
+    aes(fill = conditie),
+    shape = 21,
+    size = 4.2,
+    stroke = 0.8,
+    colour = "#263238"
+  ) +
+  
+  geom_text(
+    aes(
+      y = label_y,
+      label = significance
+    ),
+    size = 4.5,
+    fontface = "bold",
+    na.rm = TRUE
+  ) +
+  
+  facet_wrap(
+    ~ regime,
+    nrow = 1
+  ) +
+  
+  scale_x_discrete(
+    limits = condition_order,
+    drop = FALSE
+  ) +
+  
+  scale_fill_brewer(
+    palette = "Set2",
+    guide = "none"
+  ) +
+  
+  scale_y_continuous(
+    limits = c(1,5),
+    expand = expansion(mult = c(0.05, 0.16))
+  ) +
+  
+  labs(
+    x = NULL,
+    y = "Anticipated need satisfaction"
+  ) +
+  
+  theme_classic(base_size = 14) +
+  
+  theme(
+    strip.background = element_rect(
+      fill = "grey93",
+      colour = NA
+    ),
+    strip.text = element_text(
+      face = "bold",
+      size = 14
+    ),
+    axis.text.x = element_text(
+      angle = 35,
+      hjust = 1,
+      vjust = 1
+    ),
+    axis.title.y = element_text(
+      face = "bold"
+    ),
+    plot.subtitle = element_text(
+      size = 11,
+      colour = "grey30"
+    ),
+    plot.caption = element_text(
+      size = 9,
+      colour = "grey35",
+      hjust = 0
+    ),
+    panel.spacing = grid::unit(1.2, "lines")
+  )
+```
+
+**Note.** Fits a mixed model to exp_AS (anticipated autonomy satisfaction), obtains condition-specific marginal means within each regime and contrasts each threat scenario against Neutral. The original plot label refers to general need satisfaction; this discrepancy is retained.
+
+## Need frustration: scenario contrasts
+
+``` r
+### NEEDFRUS ----
+model <- lmer(
+  exp_NF ~ regime * conditie +
+    age + gender + ses + financial_situation +
+    pol_orientation +
+    (1 | ID),
+  data = dflong
+)
+emm_condition <- emmeans(
+  model,
+  ~ conditie | regime
+)
+
+plot_data <- as.data.frame(emm_condition) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order)
+  )
+
+neutral_comparisons <- contrast(
+  emm_condition,
+  method = list(
+    "Virus"   = c(-1, 1, 0, 0, 0, 0),
+    "Economy" = c(-1, 0, 1, 0, 0, 0),
+    "Terror"  = c(-1, 0, 0, 1, 0, 0),
+    "Nature"  = c(-1, 0, 0, 0, 1, 0),
+    "War"     = c(-1, 0, 0, 0, 0, 1)
+  ),
+  adjust = "tukey"
+)
+
+comparison_data <- as.data.frame(neutral_comparisons) %>%
+  dplyr::rename(
+    conditie = contrast,
+    difference_from_neutral = estimate
+  ) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order),
+    significance = case_when(
+      p.value < .001 ~ "***",
+      p.value < .010 ~ "**",
+      p.value < .050 ~ "*",
+      TRUE           ~ "ns"
+    )
+  )
+
+comparison_data
+
+plot_data <- plot_data %>%
+  left_join(
+    comparison_data %>%
+      select(
+        regime,
+        conditie,
+        difference_from_neutral,
+        p.value,
+        significance
+      ),
+    by = c("regime", "conditie")
+  ) %>%
+  mutate(
+    significance = if_else(
+      conditie == "Neutral",
+      "",
+      significance
+    )
+  )
+
+label_offset <- 0.06 * diff(range(
+  c(plot_data$asymp.LCL, plot_data$asymp.UCL),
+  na.rm = TRUE
+))
+
+plot_data <- plot_data %>%
+  mutate(
+    label_y = asymp.UCL + label_offset
+  )
+
+ggplot(
+  plot_data,
+  aes(
+    x = conditie,
+    y = emmean,
+    group = 1
+  )
+) +
+  
+  # Neutral reference line within each regime
+  geom_hline(
+    data = plot_data %>%
+      filter(conditie == "Neutral"),
+    aes(yintercept = emmean),
+    linetype = "dashed",
+    linewidth = 0.6,
+    colour = "grey55"
+  ) +
+  
+  geom_line(
+    linewidth = 1,
+    colour = "#34495E"
+  ) +
+  
+  geom_errorbar(
+    aes(
+      ymin = asymp.LCL,
+      ymax = asymp.UCL
+    ),
+    width = 0.12,
+    linewidth = 0.75,
+    colour = "#34495E"
+  ) +
+  
+  geom_point(
+    aes(fill = conditie),
+    shape = 21,
+    size = 4.2,
+    stroke = 0.8,
+    colour = "#263238"
+  ) +
+  
+  geom_text(
+    aes(
+      y = label_y,
+      label = significance
+    ),
+    size = 4.5,
+    fontface = "bold",
+    na.rm = TRUE
+  ) +
+  
+  facet_wrap(
+    ~ regime,
+    nrow = 1
+  ) +
+  
+  scale_x_discrete(
+    limits = condition_order,
+    drop = FALSE
+  ) +
+  
+  scale_fill_brewer(
+    palette = "Set2",
+    guide = "none"
+  ) +
+  
+  scale_y_continuous(
+    limits = c(1,5),
+    expand = expansion(mult = c(0.05, 0.16))
+  ) +
+  
+  labs(
+    x = NULL,
+    y = "Anticipated need frustration"
+  ) +
+  
+  theme_classic(base_size = 14) +
+  
+  theme(
+    strip.background = element_rect(
+      fill = "grey93",
+      colour = NA
+    ),
+    strip.text = element_text(
+      face = "bold",
+      size = 14
+    ),
+    axis.text.x = element_text(
+      angle = 35,
+      hjust = 1,
+      vjust = 1
+    ),
+    axis.title.y = element_text(
+      face = "bold"
+    ),
+    plot.subtitle = element_text(
+      size = 11,
+      colour = "grey30"
+    ),
+    plot.caption = element_text(
+      size = 9,
+      colour = "grey35",
+      hjust = 0
+    ),
+    panel.spacing = grid::unit(1.2, "lines")
+  )
+```
+
+**Note.** Estimates and visualizes scenario contrasts against Neutral within each political regime for anticipated need frustration.
+
+## Safety: scenario contrasts
+
+``` r
+### SAFETY ----
+model <- lmer(
+  exp_safety ~ regime * conditie +
+    age + gender + ses + financial_situation +
+    pol_orientation +
+    (1 | ID),
+  data = dflong
+)
+emm_condition <- emmeans(
+  model,
+  ~ conditie | regime
+)
+
+plot_data <- as.data.frame(emm_condition) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order)
+  )
+
+neutral_comparisons <- contrast(
+  emm_condition,
+  method = list(
+    "Virus"   = c(-1, 1, 0, 0, 0, 0),
+    "Economy" = c(-1, 0, 1, 0, 0, 0),
+    "Terror"  = c(-1, 0, 0, 1, 0, 0),
+    "Nature"  = c(-1, 0, 0, 0, 1, 0),
+    "War"     = c(-1, 0, 0, 0, 0, 1)
+  ),
+  adjust = "tukey"
+)
+
+comparison_data <- as.data.frame(neutral_comparisons) %>%
+  dplyr::rename(
+    conditie = contrast,
+    difference_from_neutral = estimate
+  ) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order),
+    significance = case_when(
+      p.value < .001 ~ "***",
+      p.value < .010 ~ "**",
+      p.value < .050 ~ "*",
+      TRUE           ~ "ns"
+    )
+  )
+
+comparison_data
+
+plot_data <- plot_data %>%
+  left_join(
+    comparison_data %>%
+      select(
+        regime,
+        conditie,
+        difference_from_neutral,
+        p.value,
+        significance
+      ),
+    by = c("regime", "conditie")
+  ) %>%
+  mutate(
+    significance = if_else(
+      conditie == "Neutral",
+      "",
+      significance
+    )
+  )
+
+label_offset <- 0.06 * diff(range(
+  c(plot_data$asymp.LCL, plot_data$asymp.UCL),
+  na.rm = TRUE
+))
+
+plot_data <- plot_data %>%
+  mutate(
+    label_y = asymp.UCL + label_offset
+  )
+
+ggplot(
+  plot_data,
+  aes(
+    x = conditie,
+    y = emmean,
+    group = 1
+  )
+) +
+  
+  # Neutral reference line within each regime
+  geom_hline(
+    data = plot_data %>%
+      filter(conditie == "Neutral"),
+    aes(yintercept = emmean),
+    linetype = "dashed",
+    linewidth = 0.6,
+    colour = "grey55"
+  ) +
+  
+  geom_line(
+    linewidth = 1,
+    colour = "#34495E"
+  ) +
+  
+  geom_errorbar(
+    aes(
+      ymin = asymp.LCL,
+      ymax = asymp.UCL
+    ),
+    width = 0.12,
+    linewidth = 0.75,
+    colour = "#34495E"
+  ) +
+  
+  geom_point(
+    aes(fill = conditie),
+    shape = 21,
+    size = 4.2,
+    stroke = 0.8,
+    colour = "#263238"
+  ) +
+  
+  geom_text(
+    aes(
+      y = label_y,
+      label = significance
+    ),
+    size = 4.5,
+    fontface = "bold",
+    na.rm = TRUE
+  ) +
+  
+  facet_wrap(
+    ~ regime,
+    nrow = 1
+  ) +
+  
+  scale_x_discrete(
+    limits = condition_order,
+    drop = FALSE
+  ) +
+  
+  scale_fill_brewer(
+    palette = "Set2",
+    guide = "none"
+  ) +
+  
+  scale_y_continuous(
+    limits = c(1,5),
+    expand = expansion(mult = c(0.05, 0.16))
+  ) +
+  
+  labs(
+    x = NULL,
+    y = "Anticipated safety"
+  ) +
+  
+  theme_classic(base_size = 14) +
+  
+  theme(
+    strip.background = element_rect(
+      fill = "grey93",
+      colour = NA
+    ),
+    strip.text = element_text(
+      face = "bold",
+      size = 14
+    ),
+    axis.text.x = element_text(
+      angle = 35,
+      hjust = 1,
+      vjust = 1
+    ),
+    axis.title.y = element_text(
+      face = "bold"
+    ),
+    plot.subtitle = element_text(
+      size = 11,
+      colour = "grey30"
+    ),
+    plot.caption = element_text(
+      size = 9,
+      colour = "grey35",
+      hjust = 0
+    ),
+    panel.spacing = grid::unit(1.2, "lines")
+  )
+```
+
+**Note.** Estimates and visualizes scenario contrasts against Neutral within each political regime for anticipated safety.
+
+## Appropriateness: scenario contrasts
+
+``` r
+### APPROPRIATNESS ----
+model <- lmer(
+  exp_gepast ~ regime * conditie +
+    age + gender + ses + financial_situation +
+    pol_orientation +
+    (1 | ID),
+  data = dflong
+)
+emm_condition <- emmeans(
+  model,
+  ~ conditie | regime
+)
+
+plot_data <- as.data.frame(emm_condition) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order)
+  )
+
+neutral_comparisons <- contrast(
+  emm_condition,
+  method = list(
+    "Virus"   = c(-1, 1, 0, 0, 0, 0),
+    "Economy" = c(-1, 0, 1, 0, 0, 0),
+    "Terror"  = c(-1, 0, 0, 1, 0, 0),
+    "Nature"  = c(-1, 0, 0, 0, 1, 0),
+    "War"     = c(-1, 0, 0, 0, 0, 1)
+  ),
+  adjust = "tukey"
+)
+
+comparison_data <- as.data.frame(neutral_comparisons) %>%
+  dplyr::rename(
+    conditie = contrast,
+    difference_from_neutral = estimate
+  ) %>%
+  mutate(
+    conditie = factor(conditie, levels = condition_order),
+    significance = case_when(
+      p.value < .001 ~ "***",
+      p.value < .010 ~ "**",
+      p.value < .050 ~ "*",
+      TRUE           ~ "ns"
+    )
+  )
+
+comparison_data
+
+plot_data <- plot_data %>%
+  left_join(
+    comparison_data %>%
+      select(
+        regime,
+        conditie,
+        difference_from_neutral,
+        p.value,
+        significance
+      ),
+    by = c("regime", "conditie")
+  ) %>%
+  mutate(
+    significance = if_else(
+      conditie == "Neutral",
+      "",
+      significance
+    )
+  )
+
+label_offset <- 0.06 * diff(range(
+  c(plot_data$asymp.LCL, plot_data$asymp.UCL),
+  na.rm = TRUE
+))
+
+plot_data <- plot_data %>%
+  mutate(
+    label_y = asymp.UCL + label_offset
+  )
+
+ggplot(
+  plot_data,
+  aes(
+    x = conditie,
+    y = emmean,
+    group = 1
+  )
+) +
+  
+  # Neutral reference line within each regime
+  geom_hline(
+    data = plot_data %>%
+      filter(conditie == "Neutral"),
+    aes(yintercept = emmean),
+    linetype = "dashed",
+    linewidth = 0.6,
+    colour = "grey55"
+  ) +
+  
+  geom_line(
+    linewidth = 1,
+    colour = "#34495E"
+  ) +
+  
+  geom_errorbar(
+    aes(
+      ymin = asymp.LCL,
+      ymax = asymp.UCL
+    ),
+    width = 0.12,
+    linewidth = 0.75,
+    colour = "#34495E"
+  ) +
+  
+  geom_point(
+    aes(fill = conditie),
+    shape = 21,
+    size = 4.2,
+    stroke = 0.8,
+    colour = "#263238"
+  ) +
+  
+  geom_text(
+    aes(
+      y = label_y,
+      label = significance
+    ),
+    size = 4.5,
+    fontface = "bold",
+    na.rm = TRUE
+  ) +
+  
+  facet_wrap(
+    ~ regime,
+    nrow = 1
+  ) +
+  
+  scale_x_discrete(
+    limits = condition_order,
+    drop = FALSE
+  ) +
+  
+  scale_fill_brewer(
+    palette = "Set2",
+    guide = "none"
+  ) +
+  
+  scale_y_continuous(
+    limits = c(1,5),
+    expand = expansion(mult = c(0.05, 0.16))
+  ) +
+  
+  labs(
+    x = NULL,
+    y = "Regime appropriateness"
+  ) +
+  
+  theme_classic(base_size = 14) +
+  
+  theme(
+    strip.background = element_rect(
+      fill = "grey93",
+      colour = NA
+    ),
+    strip.text = element_text(
+      face = "bold",
+      size = 14
+    ),
+    axis.text.x = element_text(
+      angle = 35,
+      hjust = 1,
+      vjust = 1
+    ),
+    axis.title.y = element_text(
+      face = "bold"
+    ),
+    plot.subtitle = element_text(
+      size = 11,
+      colour = "grey30"
+    ),
+    plot.caption = element_text(
+      size = 9,
+      colour = "grey35",
+      hjust = 0
+    ),
+    panel.spacing = grid::unit(1.2, "lines")
+  )
+```
+
+**Note.** Estimates and visualizes scenario contrasts against Neutral within each political regime for regime appropriateness.
+
+# Moderation analyses
+
+## Moderation by democratic values: initial SEM
+
+``` r
+## SEM interaction ----
+
+
+df$demo_values_z <- scale(df$demo_values, scale = TRUE, center = TRUE)
+
+model_mod <- '
+
+d_sat ~   a1*conditieVirus +
+  a2*conditieEconomy +
+  a3*conditieTerror +
+  a4*conditieNature +
+  a5*conditieWar +
+
+
+  # Main effects orientations
+  demo_values_z 
+
+
+d_frus ~    d1*conditieVirus +
+  d2*conditieEconomy +
+  d3*conditieTerror +
+  d4*conditieNature +
+  d5*conditieWar +
+
+  # Main effects orientations
+  demo_values_z 
+
+d_gepast ~ b1*d_sat + b2*d_frus + demo_values_z
+d_veiligheid ~  e1*d_sat  + e2*d_frus + demo_values_z
+
+d_sat ~~ d_frus
+d_gepast ~~ d_veiligheid
+
+'
+
+fit <- sem(
+  model_mod,
+  data = df,
+  estimator = "MLR",
+  missing = "fiml"
+)
+
+summary(fit, standardized = TRUE, fit.measures = TRUE, ci = TRUE)
+```
+
+**Note.** Specifies an initial structural model examining moderation by democratic values.
+
+## Moderation by democratic values: interaction terms
+
+``` r
+df$demo_values_z <- scale(df$demo_values, scale = TRUE, center = TRUE)
+
+df$virusXdemo   <- df$conditieVirus   * df$demo_values_z
+df$economyXdemo <- df$conditieEconomy * df$demo_values_z
+df$terrorXdemo  <- df$conditieTerror  * df$demo_values_z
+df$natureXdemo  <- df$conditieNature  * df$demo_values_z
+df$warXdemo     <- df$conditieWar     * df$demo_values_z
+
+model_mod <- '
+
+d_sat ~   a1*conditieVirus +
+  a2*conditieEconomy +
+  a3*conditieTerror +
+  a4*conditieNature +
+  a5*conditieWar +
+
+  # Democratic value interactions
+  m1*virusXdemo +
+  m2*economyXdemo +
+  m3*terrorXdemo +
+  m4*natureXdemo +
+  m5*warXdemo +
+
+  # Main effects orientations
+  demo_values_z 
+
+
+d_frus ~    d1*conditieVirus +
+  d2*conditieEconomy +
+  d3*conditieTerror +
+  d4*conditieNature +
+  d5*conditieWar +
+
+  # Democratic value interactions
+  n1*virusXdemo +
+  n2*economyXdemo +
+  n3*terrorXdemo +
+  n4*natureXdemo +
+  n5*warXdemo +
+
+  # Main effects orientations
+  demo_values_z 
+
+d_gepast ~ b1*d_sat + b2*d_frus
+d_veiligheid ~  e1*d_sat  + e2*d_frus
+
+d_sat ~~ d_frus
+d_gepast ~~ d_veiligheid
+
+'
+
+fit <- sem(
+  model_mod,
+  data = df,
+  estimator = "MLR",
+  missing = "fiml"
+)
+
+summary(fit, standardized = TRUE, fit.measures = TRUE, ci = TRUE)
+```
+
+**Note.** Creates explicit products between threat-condition indicators and standardized democratic values and fits the revised moderated SEM.
+
+## Probing and visualizing moderation
+
+``` r
+df$demo_values_z <- as.numeric(df$demo_values_z)
+model2 <- lm(
+  d_frus ~ conditie * demo_values_z,
+  data = df
+)
+anova(model2)
+effectsize::eta_squared(model2)
+library(ggeffects)
+pred <- ggpredict(model2, terms = c("conditie","demo_values_z[-2,2]"))
+pred <- as.data.frame(pred)
+pred$x <- as.factor(pred$x)
+# levels(pred$x) <- c('Low','High')
+
+ss <- interactions::sim_slopes(model2,pred = "conditie",modx = "demo_values_z",centered = "all")
+ss <- ss$slopes
+ss <- ss %>%
+  dplyr::mutate(stars = case_when(
+    p < .001 ~ "***",
+    p < .01  ~ "**",
+    p < .05  ~ "*",
+    TRUE     ~ ""
+  ))
+ss
+# ss$stand <- round(ss$Est.*(sd(as.numeric(df$demo_values_z),na.rm=TRUE)/sd(df$d_sat,na.rm=TRUE)),2)
+# ss$stand <- sub("^(-?)0\\.", "\\1.", sprintf("%.2f", ss$stand))
+pred
+pred$group <- as.factor(pred$group)
+levels(pred$group) <- c('Low','High')
+
+ggplot(
+  pred,
+  aes(
+    x = x,
+    y = predicted,
+    color = group,
+    shape = group,
+    group = group
+  )
+) +
+  # lines
+  geom_line(linewidth = 1) +
+  
+  # symbols
+  geom_point(size = 3) +
+  geom_text(
+    data = data.frame(
+      condition = c("Neutral", "Virus", "Economy", "Terror", "Nature", "War"),
+      label = c("-.28***", "-.13***", "-.12***", "-.18***", "-.18***", "-.18***"),
+      ypos = c(-1.2, -0.9, -0.93, -0.95, -0.85, -0.8)
+    ),
+    aes(x = condition, y = ypos, label = label),
+    inherit.aes = FALSE,
+    show.legend = FALSE,
+    color = "black",
+    size = 4
+  ) +
+  scale_color_brewer(palette = "Set1") +
+
+  labs(
+    x = "Condition",
+    y = "Relative anticipated need frustration\n(Democratic vs Autocratic regime)",
+    color = "Democratic orientation",
+    shape = "Democratic orientation"
+  ) +
+  
+  coord_cartesian(
+    ylim = c(-2, 0)
+  ) +
+  
+  theme_classic(base_size = 14) +
+  
+  theme(
+    legend.position = "right",
+    
+    axis.title.x = element_text(
+      margin = margin(t = 12)
+    ),
+    
+    axis.title.y = element_text(
+      margin = margin(r = 12)
+    ),
+    
+    legend.title = element_text(
+      face = "bold"
+    )
+  )
+```
+
+**Note.** Fits a linear interaction model for relative anticipated need frustration, obtains predicted values and probes simple slopes. Plot annotations include hard-coded values from the original script; they have not been independently verified.

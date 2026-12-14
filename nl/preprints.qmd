@@ -1,0 +1,11 @@
+---
+title: Preprints
+lang: nl
+---
+
+::: {.language}
+[English](../preprints.qmd) · **Nederlands**
+
+:::
+
+Hier verschijnen publiek vrijgegeven preprints met versies, PDF, DOI, citaat en projectlink. Er zijn nog geen geverifieerde preprintbestanden toegevoegd.

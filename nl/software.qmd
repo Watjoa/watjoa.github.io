@@ -1,0 +1,23 @@
+---
+title: Software & bronnen
+lang: nl
+---
+
+::: {.language}
+[English](../software.qmd) · **Nederlands**
+
+:::
+
+## CaviR
+R-pakket met functies voor MANOVA, interactiefiguren en correlatietabellen.
+
+## Societal Needs DataHub
+Tool om maatschappelijke datasets te vinden en te visualiseren. Zie ook [Impact](impact.qmd).
+
+## Publication Tool
+Hulpmiddel om wetenschappelijke manuscripten te structureren.
+
+## Reproduceerbare R-voorbeelden
+[Download voorbeeldscript](../downloads/example-analysis.R) (gesimuleerde data).
+
+[Mijn GitHub-profiel](https://github.com/Watjoa). Individuele repositorylinks worden toegevoegd na verificatie.

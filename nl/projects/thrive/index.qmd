@@ -1,0 +1,21 @@
+---
+title: THRIVE
+lang: nl
+---
+
+::: {.language}
+[English](../../../projects/thrive/index.qmd) · **Nederlands**
+
+:::
+
+**Samenwerkingsproject / afrondingsfase**
+
+Onderzoek en disseminatie binnen het BELSPO-project THRIVE.
+
+## Onderzoeksvraag
+Welke psychologische processen staan centraal in deze onderzoekslijn, en hoe hangen zij samen met individueel en collectief functioneren?
+
+## Open wetenschap
+[Materialen, protocol, R-syntax, data en resultaten](open.qmd)
+
+[Alle publicaties](../../publications.qmd)

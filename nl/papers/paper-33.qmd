@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 33
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-33.qmd) · **Nederlands**
+
+:::
+
+Morbée, S., Waterschoot, J., Yzerbyt, V., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., Van Oost, P., De Craene, S., & Vansteenkiste, M. (2022). Personal and contextual determinants of COVID-19 vaccination intention: a vignette study. *Expert Review of Vaccines, 21(10)*, 1475-1485.
+
+[DOI](https://doi.org/10.1080/14760584.2022.2105212)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

@@ -1,0 +1,19 @@
+---
+title: Open-science record 21
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-21.qmd)
+
+:::
+
+Vansteenkiste, M.,\* Waterschoot, J.,\* Morbée, S., Van Oost, P., Schmitz, M., Klein, O., Luminet, O., Yzerbyt, V., & Van den Bergh, O. (2023). Psychological science and its societal mission during the SARS-CoV-2 pandemic: The Motivation Barometer as an evidence-informed policy instrument in Belgium. *Social Issues and Policy Review, 18(1)*, 59-88.
+
+[DOI](https://doi.org/10.1111/sipr.12101)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).

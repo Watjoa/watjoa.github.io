@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 18
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-18.qmd) · **Nederlands**
+
+:::
+
+van der Kaap ‐ Deeder, J., Bülow, A., Waterschoot, J., Truyen, I., & Keijsers, L. (2023). A moment of autonomy support brightens adolescents’ mood: Autonomy support, psychological control and adolescent affect in everyday life. *Child Development, 94(6)*, 1659-1671.
+
+[DOI](https://doi.org/10.1111/cdev.13942)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatie in ontwikkeling en relaties](../projects/development/open.qmd).

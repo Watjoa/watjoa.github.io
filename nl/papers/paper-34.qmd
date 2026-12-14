@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 34
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-34.qmd) · **Nederlands**
+
+:::
+
+Brenning, K., Waterschoot, J., Dieleman, L., Morbée, S., Vermote, B., Soenens, B., Van der Kaap-Deeder, J., van den Bogaard, D., & Vansteenkiste, M. (2022). Maladaptive Emotion Regulation as a Vulnerability Factor during the COVID-19 Pandemic: A 10-Wave Longitudinal Study. *Stress & Health, 39(3)*, 562-575.
+
+[DOI](https://doi.org/10.1002/smi.3204)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

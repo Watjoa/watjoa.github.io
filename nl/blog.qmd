@@ -1,0 +1,11 @@
+---
+title: Blog
+lang: nl
+---
+
+::: {.language}
+[English](../blog.qmd) · **Nederlands**
+
+:::
+
+Reflecties over motivatie, democratie, maatschappelijke omstandigheden en onderzoeksmethoden. Nieuwe bijdragen verschijnen hier; er zijn nog geen gepubliceerde blogposts.

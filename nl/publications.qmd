@@ -1,0 +1,395 @@
+---
+title: Publicaties
+lang: nl
+---
+
+::: {.language}
+[English](../publications.qmd) · **Nederlands**
+
+:::
+
+Mijn wetenschappelijke publicaties, per jaar. Elk artikel bevat een DOI en een link naar de open-wetenschapsfiche. [Preprints](preprints.qmd).
+
+## 2026
+
+::: {.pub}
+Waterschoot, J., Morbée, S., De Mulder, F., Soenens, B., & Vansteenkiste, M. (2026). Turning Distress into Growth: A Longitudinal Study on the Benefits of Integrative Emotion Regulation. *Current Psychology, 45(22)*, Article 1738.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s12144-026-10308-0){.pub-link} [Open-wetenschapsfiche](papers/paper-01.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Yzerbyt, V., Morbée, S., Ryan, R. M., & Vansteenkiste, M. (2026). Health Policies can Impact Citizens’ Psychological Needs and Mental Health: Evidence from Covid-Safe Health Certifications. *Journal of Health Psychology*. Advance online publication.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1177/13591053261497889){.pub-link} [Open-wetenschapsfiche](papers/paper-02.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Beylat, M., Lalot, F., Vansteenkiste, M., Waterschoot, J., Klein, O., & Yzebyt, V. (2026). No fear needed when trust runs deep: the interplay of risk perception and institutional integrity shapes vaccination. *Political Psychology, 47*, e70179.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/pops.70179){.pub-link} [Open-wetenschapsfiche](papers/paper-03.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., & Ryan, R. M. (2026). The Impact of Democracy on People’s Well-Being through Enhanced Autonomy: Findings from Three Cross-National Surveys. *Political Psychology, 47*, e70157.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/pops.70157){.pub-link} [Open-wetenschapsfiche](papers/paper-04.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Flamant, N., Soenens, B., Tiemeier, H., Waterschoot, J., & Prinzie, P. (2026). Examining bidirectional associations between overprotective parenting and adolescent problem behaviors: a multiverse analysis. *Journal of Child Psychology and Psychiatry, and Allied Disciplines*, Advance online publication.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/jcpp.70166){.pub-link} [Open-wetenschapsfiche](papers/paper-05.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Morbée, S., Soenens, B., Pinoy, E., & Vansteenkiste, M. (2026). How to keep oneself motivated when engaging in a boring activity? The differential effects of autonomy- and control-oriented self-motivating strategies. *Motivation Science*. Advance online publication.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/mot0000423){.pub-link} [Open-wetenschapsfiche](papers/paper-06.qmd){.pub-link}
+:::
+:::
+
+## 2025
+
+::: {.pub}
+Marsh, H. W., Ryan, R. M., Dicke, T., Pekrun, R., Guo, J., Bradshaw, E., L., Reeve, J., Lüdtke, O., Clarke, T. & Waterschoot, J. (2025). Basic Psychological Needs Under Constrained Autonomy: A Substantive- Methodological Reflection and Analysis of School Leaders’ Needs from a Self-Determination Theory Perspective. *Educational Psychology Review, 37(4)*, Article 113.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s10648-025-10079-3){.pub-link} [Open-wetenschapsfiche](papers/paper-07.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Bradshaw, E. L., Duineveld, J., & Ryan, R. M. (2025). The link between perceived group need support and thwarting and personal wellness: The moderating role of identity centrality. *Group Dynamics: Theory, Research, and Practice, 29(4)*, 227-245.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/gdn0000242){.pub-link} [Open-wetenschapsfiche](papers/paper-08.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, M., Waterschoot, J., & Roets, A. (2025). From relatedness frustrated to violent extremism: The mediating role of aggression. *Motivation and Emotion, 50*, 389–402.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s11031-025-10140-2){.pub-link} [Open-wetenschapsfiche](papers/paper-09.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Vrijders, B. , Weinstein, N., Paulmann, S., Soenens, B., Waterschoot, J., & Vansteenkiste, M. (2025). Your Prosody Matters! The Effect of Controlling Tone of Voice on Listeners’ Experienced Autonomy Frustration, Closeness, and Willingness to Collaborate with the Speaker. *Motivation Science, 11(1)*, 49-66.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/mot0000357){.pub-link} [Open-wetenschapsfiche](papers/paper-10.qmd){.pub-link}
+:::
+:::
+
+## 2024
+
+::: {.pub}
+Brisbois, M, Schmitz, M., Vansteenkiste, M., Yzerbyt, V., Van Oost, P., Morbée, S., Waterschoot, J., Luminet, O., Van den Bergh, O., Raemdonck, E., & Klein, O. (2024). Attitudes towards mandatory vaccination and the COVID certificate as a function of vaccination status and risk perception: A vignette-based study. *Analyses of Social Issues and Public Policy, 25(1)*. Advance online publication.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/asap.12435){.pub-link} [Open-wetenschapsfiche](papers/paper-11.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Van Oost, P., Schmitz, M., Klein, O., Brisbois, M., Luminet, O., Morbée, S., Raemdonck, E., Van den Bergh, O., Vansteenkiste, M., Waterschoot, J., & Yzerbyt, V. (2024). When views about alternative medicine, nature and god come in the way of people’s vaccination intentions. *European Journal of Social Psychology, 54(3)*, 767-784.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1002/ejsp.3047){.pub-link} [Open-wetenschapsfiche](papers/paper-12.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Vansteenkiste, M., Brisbois, M., Klein, O., Luminet, O., Morbée, S., Raemdonck, E., Schmitz, M., Van Oost, P., Yzerbyt, V. & Van den Bergh, O. (2024). Risk perception as a motivational resource during the COVID-19 pandemic: the role of vaccination status and emerging variants. *BMC Public Health, 24(1)*, 731.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1186/s12889-024-18020-z){.pub-link} [Open-wetenschapsfiche](papers/paper-13.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Morbée, S., Yzerbyt, V., Van Oost, P., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., & Vansteenkiste, M. (2024). Why Motivation for Adhering to COVID-19 Measures Matters: Investigating Time-Lagged Associations with Epidemiological Indicators. *Motivation Science, 10(4)*, 366–378.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/mot0000346){.pub-link} [Open-wetenschapsfiche](papers/paper-14.qmd){.pub-link}
+:::
+:::
+
+## 2023
+
+::: {.pub}
+Desimpelaere, E., Soenens, B., Prinzie, P., Waterschoot, J., Vansteenkiste, M., Morbée, S., Schrooyen, C., & De Pauw, S. (2023). Parents’ Stress, Parental Burnout, and Parenting Behavior during the COVID-19 Pandemic: Comparing Parents of Children with and without Complex Care Needs. *Journal of Child Family Studies, 32(12)*, 3681–3696.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s10826-023-02702-0){.pub-link} [Open-wetenschapsfiche](papers/paper-15.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Haerens, L., Soenens, B., Loeys, T., De Clerck, T., Waterschoot, J., & Vansteenkiste, M. (2023). Predictors and Outcomes of Sports Coaches’ Athlete-Invested Contingent Self-worth. *Psychology of Sport and Exercise, 69*,102478.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.psychsport.2023.102478){.pub-link} [Open-wetenschapsfiche](papers/paper-16.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Vermote, B., Morbée, S., Soenens, B., Vansteenkiste, M., Waterschoot, J., Beyers, W., & der Kaap-Deeder, V. (2023). How do late adults experience meaning during the COVID-19 lockdown? The role of intrinsic goals. *Journal of Happiness, 24(5)*, 1759-1780.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s10902-023-00657-z){.pub-link} [Open-wetenschapsfiche](papers/paper-17.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+van der Kaap ‐ Deeder, J., Bülow, A., Waterschoot, J., Truyen, I., & Keijsers, L. (2023). A moment of autonomy support brightens adolescents’ mood: Autonomy support, psychological control and adolescent affect in everyday life. *Child Development, 94(6)*, 1659-1671.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/cdev.13942){.pub-link} [Open-wetenschapsfiche](papers/paper-18.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Waterschoot, J., De Muynck, G. J., Haerens, L., Soenens, B., & Vansteenkiste, M. (2023). Identifying profiles of parental (de) motivating behaviors in youth sports: A multi-informant approach. *Motivation and Emotion, 47(6)*, 990-1006.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s11031-023-10040-3){.pub-link} [Open-wetenschapsfiche](papers/paper-19.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Sypré, S., Waterschoot, J., Soenens, B., Verschueren, K., & Vansteenkiste, M. (2023). Do Teachers Use Distinct Motivational Styles for Cognitively Gifted Learners? The Role of Effectiveness Beliefs, Fixed Mindset, and Misconceptions about Giftedness. *European Journal of Psychology of Education, 39(2)*, 999-1025.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s10212-023-00716-2){.pub-link} [Open-wetenschapsfiche](papers/paper-20.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Vansteenkiste, M.,\* Waterschoot, J.,\* Morbée, S., Van Oost, P., Schmitz, M., Klein, O., Luminet, O., Yzerbyt, V., & Van den Bergh, O. (2023). Psychological science and its societal mission during the SARS-CoV-2 pandemic: The Motivation Barometer as an evidence-informed policy instrument in Belgium. *Social Issues and Policy Review, 18(1)*, 59-88.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/sipr.12101){.pub-link} [Open-wetenschapsfiche](papers/paper-21.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Yzerbyt, V., Soenens, B., Van den Bergh, O., Morbée, S., Schmitz, M., Van Oost, P., Luminet, O., Klein, O., & Vansteenkiste, M. (2023). How do vaccination intentions change over time? The role of motivational growth. *Health Psychology, 42(2)*, 113–123.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/hea0001228){.pub-link} [Open-wetenschapsfiche](papers/paper-22.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Van Oost, P., Vansteenkiste, M., Bribois, M., Schmitz, M., Morbée, S., Klein, O., Luminet, O., Van den Bergh, O., Raemdonck, E., & Yzerbyt, V. (2023). Who is Motivated to Accept a Booster and Annual Dose? A Dimensional and Person-Centered Approach. *Applied Psychology: Health and Well-Being, 15(4)*, 1293-1318.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/aphw.12437){.pub-link} [Open-wetenschapsfiche](papers/paper-23.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Morbée, S., Van den Bergh, O., Yzerbyt, V., Raemdonck, E., Brisbois, M., Schmitz, M., Klein, O., Luminet, O., Van Oost, P., & Vansteenkiste, M. (2023). How the Stringency of the COVID-19 Restrictions Influences Motivation for Adherence and Well-Being: The Critical Role of Proportionality. *International Journal of Health Policy and Management, 12(1)*, 1-13.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.34172/ijhpm.2023.8021){.pub-link} [Open-wetenschapsfiche](papers/paper-24.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Morbée, S., Soenens, B., Van den Bergh, O., Raemdonck, E., Brisbois, M., Schmitz, M., Klein, O., Luminet, O., Van Oost, P., Yzerbyt, V., & Vansteenkiste, M. (2023). Psychological need fulfillment as a source of resilience: Its protective role in concerns and symptoms of anxiety and depression during the COVID-19 pandemic. *Applied Psychology. Health and Well-Being, 16(2)*, 632–652.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1111/aphw.12508){.pub-link} [Open-wetenschapsfiche](papers/paper-25.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Beeckman, M., Loeys, T., Waterschoot, J., Cardon, G., Haerens, L., & Vansteenkiste, M. (2023). A Brief Report on the Reciprocal Associations between Physical Activity and Mental Well-being during the First 9 Weeks of the COVID-19 Lockdown in Belgium. *Mental Health and Physical Activity, 24*, 100500.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.mhpa.2022.100500){.pub-link} [Open-wetenschapsfiche](papers/paper-26.qmd){.pub-link}
+:::
+:::
+
+## 2022
+
+::: {.pub}
+Legate, N., Ngyuen, T. V., Weinstein, N., Moller, A., Legault, L., Vally, Z., … & Ogbonnaya, C. E. (2022). A global experiment on motivating social distancing during the COVID-19 pandemic. *Proceedings of the National Academy of Sciences, 119(22)*,1-11.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1073/pnas.2111091119){.pub-link} [Open-wetenschapsfiche](papers/paper-27.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Van Oost, P., Yzerbyt, V., Schmitz, M., Vansteenkiste, M., Luminet, O., Morbée, S., Van den Bergh, O., Waterschoot, J., & Klein, O. (2022). The relation between conspiracism, government trust, and COVID-19 vaccination intentions: The key role of motivation. *Social Science & Medicine, 301*, 114926.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.socscimed.2022.114926){.pub-link} [Open-wetenschapsfiche](papers/paper-28.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Schmitz, M., Luminet, O., Klein, O., Morbée, S., Van den Bergh, O., Van Oost, P., Waterschoot, J., Yzerbyt, V., & Vansteenkiste, M. (2022). Predicting vaccine uptake during COVID-19 crisis: A motivational approach. *Vaccine, 40(2)*, 288-297.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.vaccine.2021.11.068){.pub-link} [Open-wetenschapsfiche](papers/paper-29.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Wauters, A., Vervoort, T., Dhondt, K., Soenens, B., Vansteenkiste, M., Morbée, S., Waterschoot, J., Haerynck, F., Vandekerckhove, K., Verhelst, H., Van Aken, S., Raes, A., Schelstraete, P., Vande Walle, J., & Van Hoecke, E. (2022). Mental health outcomes among parents of children with a chronic disease during the COVID-19 pandemic: The role of parental burn-out. *Journal of Pediatric Psychology, 47(4)*, 420-431.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1093/jpepsy/jsab129){.pub-link} [Open-wetenschapsfiche](papers/paper-30.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Vansteenkiste, M., Waterschoot, J., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., Van Oost, P., & Yzerbyt, V. (2022). The Role of Communication Style and External Motivators in Predicting Vaccination Experiences and Intentions: An Experimental Vignette Study. *Health Communication, 38(13)*, 2894-2903.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1080/10410236.2022.2125012){.pub-link} [Open-wetenschapsfiche](papers/paper-31.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Van de Casteele, M., Waterschoot, J., Anthierens, S., DeSmet, A., Galand, B., Goossens, H., Morbée, S., & Vansteenkiste, M. (2022). Saliva testing among teachers during the COVID-19 pandemic: Effects on health concerns, well-being, and precautionary behavior. *Social Science & Medicine, 311*, 115295.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.socscimed.2022.115295){.pub-link} [Open-wetenschapsfiche](papers/paper-32.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Waterschoot, J., Yzerbyt, V., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., Van Oost, P., De Craene, S., & Vansteenkiste, M. (2022). Personal and contextual determinants of COVID-19 vaccination intention: a vignette study. *Expert Review of Vaccines, 21(10)*, 1475-1485.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1080/14760584.2022.2105212){.pub-link} [Open-wetenschapsfiche](papers/paper-33.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Brenning, K., Waterschoot, J., Dieleman, L., Morbée, S., Vermote, B., Soenens, B., Van der Kaap-Deeder, J., van den Bogaard, D., & Vansteenkiste, M. (2022). Maladaptive Emotion Regulation as a Vulnerability Factor during the COVID-19 Pandemic: A 10-Wave Longitudinal Study. *Stress & Health, 39(3)*, 562-575.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1002/smi.3204){.pub-link} [Open-wetenschapsfiche](papers/paper-34.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Vermote, B., Waterschoot, J., Morbée, S., Van der Kaap-Deeder, J., Schrooyen, C., Soenens, B., Ryan, R., & Vansteenkiste, M. (2022). Do Psychological Needs Play a Role in Times of Uncertainty? Associations with Well-Being During the COVID-19 Crisis. *Journal of Happiness Studies, 23(1)*, 257–283.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s10902-021-00398-x){.pub-link} [Open-wetenschapsfiche](papers/paper-35.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Morbée, S., Van den Bergh, O., & Vansteenkiste, M. (2022). Merry Christmas and a ‘Healthy’ New Year: Assessing people’s Expectations regarding Christmas Gathering in Pandemic Times. *European Journal of Health Psychology, 30(1)*, 17–28.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1027/2512-8442/a000114){.pub-link} [Open-wetenschapsfiche](papers/paper-36.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Morbée, S., Vermote, B., Brenning, K., Flamant, N., Vansteenkiste, M., & Soenens, B. (2022). Emotion regulation in times of COVID-19: A person-centered approach based on self-determination theory. *Current Psychology, 42*, 20211–20225.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s12144-021-02623-5){.pub-link} [Open-wetenschapsfiche](papers/paper-37.qmd){.pub-link}
+:::
+:::
+
+## 2021
+
+::: {.pub}
+van der Kaap-Deeder, J., Vermote, B., Waterschoot, J., Soenens, B., Morbée, S., & Vansteenkiste, M. (2021). The role of ego integrity and despair in older adults’ well-being during the COVID-19 crisis: the mediating role of need-based experiences. *European Journal of Ageing, 19(1)*, 117–129.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s10433-021-00610-0){.pub-link} [Open-wetenschapsfiche](papers/paper-38.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Schrooyen, C., Soenens, B., Waterschoot, J., Vermote, B., Morbée, S., Beyers, W., Brenning, K., Dieleman, L., Van der Kaap-Deeder, J., & Vansteenkiste, M. (2021). Parental identity as a resource for parental adaptation during the COVID-19 lockdown. *Journal of Family Psychology, 35(8)*, 1053-1064.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/fam0000895){.pub-link} [Open-wetenschapsfiche](papers/paper-39.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Vermote, B., Waterschoot, J., Dieleman, L., Soenens, B., Van den Bergh, O., Ryan, R. M., Vanhalst, J., De Muynck, G.-J., & Vansteenkiste, M. (2021). Adherence to COVID-19 measures: The critical role of autonomous motivation on a short- and long-term basis. *Motivation Science, 7(4)*, 487–496.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1037/mot0000250){.pub-link} [Open-wetenschapsfiche](papers/paper-40.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Morbée, S., Haerens, L., Waterschoot, J., & Vansteenkiste, M. (2021). Which cyclists manage to cope with the corona crisis in a resilient way? The role of motivational profiles. *International Journal of Sport and Exercise Psychology, 20(4)*, 1049-1067.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1080/1612197X.2021.1940241){.pub-link} [Open-wetenschapsfiche](papers/paper-41.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Van der Kaap-Deeder, J., Morbée, S., Soenens, B., & Vansteenkiste, M. (2021). “How to unlock myself from boredom?” The role of mindfulness and a dual awareness-and action-oriented pathway during the COVID-19 lockdown. *Personality and Individual Differences, 175*, 110729.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.paid.2021.110729){.pub-link} [Open-wetenschapsfiche](papers/paper-42.qmd){.pub-link}
+:::
+:::
+
+## 2020
+
+::: {.pub}
+Waterschoot, J., van der Kaap-Deeder, J., & Vansteenkiste, M. (2020). The role of competence-related attentional bias and resilience in restoring thwarted feelings of competence. *Motivation and Emotion, 44(1)*, 82-98.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1007/s11031-019-09776-8){.pub-link} [Open-wetenschapsfiche](papers/paper-43.qmd){.pub-link}
+:::
+:::
+
+## 2019
+
+::: {.pub}
+De Muynck, G. J., Soenens, B., Waterschoot, J., Degraeuwe, L., Broek, G. V., & Vansteenkiste, M. (2019). Towards a more refined insight in the critical motivating features of choice: An experimental study among recreational rope skippers. *Psychology of Sport and Exercise, 45*, 101561.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.psychsport.2019.101561){.pub-link} [Open-wetenschapsfiche](papers/paper-44.qmd){.pub-link}
+:::
+:::
+
+::: {.pub}
+Waterschoot, J., Vansteenkiste, M., & Soenens, B. (2019). The effects of experimentally induced choice on elementary school children’s intrinsic motivation: The moderating role of indecisiveness and teacher– student relatedness. *Journal of Experimental Child Psychology, 188*, 104692.
+
+::: {.pub-actions}
+[DOI](https://doi.org/10.1016/j.jecp.2019.104692){.pub-link} [Open-wetenschapsfiche](papers/paper-45.qmd){.pub-link}
+:::
+:::
+
+## Book chapter
+
+Vansteenkiste, M., Soenens, B., & Waterschoot, J. (2022). Catalyzing Intrinsic and Internalized Motivation: The Role of Basic Psychological Needs and Their Support. *Oxford Handbook of Educational Psychology*. [DOI](https://doi.org/10.1093/oxfordhb/9780199841332.013.41)
+
+## Doctoral dissertation
+
+Waterschoot, J. (2023). *The motivation barometer during the COVID-19 crisis in Belgium: the role of basic needs, risk perception and motivation predicting behavior and well-being*. Ghent University.

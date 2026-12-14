@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: docs
+  # render:
+  # - '*.qmd'
+  # - nl/**/*.qmd
+  # - projects/**/*.qmd
+  # - papers/**/*.qmd
+  # - blog/**/*.qmd
+  # resources:
+  # - assets/**
+  # - downloads/**
+website:
+  title: Joachim Waterschoot
+  site-url: https://watjoa.github.io/
+  search: true
+  navbar:
+    left:
+    - href: index.qmd
+      text: Home
+    - href: publications.qmd
+      text: Publications
+    - href: software.qmd
+      text: Software & resources
+    - href: impact.qmd
+      text: Impact
+    - href: talks.qmd
+      text: Talks
+    - href: blog.qmd
+      text: Blog
+    right:
+    - href: contact.qmd
+      text: Contact
+    - href: nl/index.qmd
+      text: NL
+    - icon: github
+      href: https://github.com/Watjoa
+  page-footer:
+    left: Joachim Waterschoot · Ghent University
+    right: '[ORCID](https://orcid.org/0000-0003-0845-9310)'
+
+format:
+  html:
+    theme:
+    - flatly
+    - assets/theme.scss
+    css: assets/styles.css
+    toc: true
+    include-after-body: assets/localize-nav.html
+execute:
+  freeze: auto

@@ -1,0 +1,21 @@
+---
+title: Democracy and human flourishing
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../../nl/projects/democracy/index.qmd)
+
+:::
+
+**Research line**
+
+Cross-national and experimental research on political systems, autonomy, legitimacy and well-being.
+
+## Research question
+Which psychological processes are central to this research line, and how do they relate to individual and collective functioning?
+
+## Open science
+[Materials, protocol, R code, data and results](open.qmd)
+
+[All publications](../../publications.qmd)

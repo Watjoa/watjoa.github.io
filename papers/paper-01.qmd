@@ -1,0 +1,19 @@
+---
+title: Open-science record 1
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-01.qmd)
+
+:::
+
+Waterschoot, J., Morbée, S., De Mulder, F., Soenens, B., & Vansteenkiste, M. (2026). Turning Distress into Growth: A Longitudinal Study on the Benefits of Integrative Emotion Regulation. *Current Psychology, 45(22)*, Article 1738.
+
+[DOI](https://doi.org/10.1007/s12144-026-10308-0)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Self-motivation and emotion regulation](../projects/self-motivation/open.qmd).

@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 36
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-36.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Morbée, S., Van den Bergh, O., & Vansteenkiste, M. (2022). Merry Christmas and a ‘Healthy’ New Year: Assessing people’s Expectations regarding Christmas Gathering in Pandemic Times. *European Journal of Health Psychology, 30(1)*, 17–28.
+
+[DOI](https://doi.org/10.1027/2512-8442/a000114)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

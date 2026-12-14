@@ -1,0 +1,118 @@
+---
+title: "Societal Impact"
+subtitle: "Connecting psychological science, public policy, and society"
+lang: en
+---
+
+I believe that psychological science has an important societal 
+mission. Understanding how societal conditions shape people's 
+motivation, psychological needs, and well-being can help inform 
+policies that enable both individuals and societies to flourish.
+
+Through policy-oriented research, public reports, media contributions, 
+and dialogue with societal stakeholders, I aim to bridge the gap 
+between scientific knowledge and societal practice.
+
+## Science and public policy
+
+*Bringing psychological insights into public decision-making.*
+
+During the COVID-19 pandemic, the Motivation Barometer contributed 
+to evidence-informed policymaking in Belgium by systematically 
+monitoring citizens' motivation, risk perception, psychological 
+needs, mental health, and responses to governmental communication.
+
+This work resulted in 40 public research reports, translating 
+scientific findings into concrete recommendations for policymakers 
+and societal stakeholders. These insights extend beyond the pandemic 
+and speak to broader questions of how governments can foster 
+citizens' engagement, resilience, and well-being in times of 
+societal challenges.
+
+This approach was further extended through the Climate Monitor 
+(2023), exploring the psychological dimensions of climate-related 
+challenges.
+
+[Motivation Barometer](https://www.motivationbarometer.com/){.btn .btn-primary}
+
+## Public engagement and knowledge dissemination
+
+*Creating dialogue between science and society.*
+
+Beyond academic publications, I engage with policymakers, 
+practitioners, and the broader public through lectures, panel 
+discussions, workshops, and public communication.
+
+These exchanges provide opportunities not only to translate 
+scientific insights into practice, but also to identify societal 
+questions that deserve greater scientific attention.
+
+[Explore my talks and presentations](talks.qmd){.btn .btn-outline-primary}
+
+## Societal data and open resources
+
+*Making societal and psychological data more accessible.*
+
+Understanding societal challenges requires access to reliable 
+and accessible data. Through the Societal Needs DataHub, I aim 
+to facilitate the exploration of societal conditions and their 
+relationship with psychological functioning.
+
+The initiative reflects my broader commitment to making scientific 
+knowledge accessible beyond the academic community.
+
+[Explore the DataHub](https://watjoa.github.io/psyco-datahub/documentation/){.btn .btn-primary}
+
+## Media and podcasts
+
+*Communicating psychological science beyond academia.*
+
+My research has been featured in various media outlets, including 
+Radio 1, Radio 2, Joe FM, national newspapers, and regional 
+television. These contributions address the psychological dimensions 
+of societal challenges, including motivation, risk perception, 
+vaccination, and mental health.
+
+### Podcasts
+
+- **Risicoperceptie** — A conversation about risk perception.  
+  [Listen on Spotify](https://open.spotify.com/episode/2GjCmZTxjONfmgYBNhPNJu?si=b42b1c292a664f25){.pub-link}
+
+### Selected media contributions
+
+**2026**
+
+- **CheckVibes** — Corona was ellendig. Maar ook fantastisch.  
+  [Read article](https://www.checkvibes.be/post/corona-was-ellendig-maar-ook-fantastisch-dit-zijn-vijf-redenen-waarom){.pub-link}
+
+**2022**
+
+- **De Standaard** — 80-plussers zijn al aan vijfde vaccinprik toe.  
+  [Read article](https://www.standaard.be/cnt/dmf20220802_95402521){.pub-link}
+
+**2021**
+
+- **De Morgen** — Ruim zeven op de tien studenten willen zich laten vaccineren.  
+  [Read article](https://www.demorgen.be/nieuws/ruim-zeven-op-de-tien-studenten-willen-zich-laten-vaccineren~bf8e38e6/){.pub-link}
+
+- **Durf Denken (Ghent University)** — Gedrag als sleutel om deze crisis te overwinnen.  
+  [Read article](https://www.durfdenken.be/nl/onderzoek-en-maatschappij/gedrag-als-sleutel-om-deze-crisis-te-overwinnen-de-motivatiebarometer-van){.pub-link}
+
+**2020**
+
+- **Het Laatste Nieuws** — Motivatiecampagne is cruciaal om deze volksmarathon vol te houden.  
+  [Read article](https://www.hln.be/binnenland/psychologen-motivatiecampagne-is-cruciaal-om-deze-volksmarathon-vol-te-houden~a04c211d/){.pub-link}
+
+- **Knack** — De quarantaineparadox: hoe corona ons tijdsbesef verandert.  
+  [Read article](https://www.knack.be/nieuws/gezondheid/de-quarantaineparadox-hoe-corona-ons-tijdsbesef-verandert/){.pub-link}
+
+---
+
+## Interested in collaborating?
+
+I welcome opportunities to exchange ideas with policymakers, 
+public institutions, societal organizations, journalists, and 
+practitioners interested in the psychological dimensions of 
+societal challenges.
+
+[Get in touch](contact.qmd){.btn .btn-primary}

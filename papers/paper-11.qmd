@@ -1,0 +1,19 @@
+---
+title: Open-science record 11
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-11.qmd)
+
+:::
+
+Brisbois, M, Schmitz, M., Vansteenkiste, M., Yzerbyt, V., Van Oost, P., Morbée, S., Waterschoot, J., Luminet, O., Van den Bergh, O., Raemdonck, E., & Klein, O. (2024). Attitudes towards mandatory vaccination and the COVID certificate as a function of vaccination status and risk perception: A vignette-based study. *Analyses of Social Issues and Public Policy, 25(1)*. Advance online publication.
+
+[DOI](https://doi.org/10.1111/asap.12435)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).

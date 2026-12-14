@@ -1,0 +1,21 @@
+---
+title: Self-motivation and emotion regulation
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../../nl/projects/self-motivation/index.qmd)
+
+:::
+
+**Research line**
+
+How people sustain motivation and integrate emotions during challenging or boring activities.
+
+## Research question
+Which psychological processes are central to this research line, and how do they relate to individual and collective functioning?
+
+## Open science
+[Materials, protocol, R code, data and results](open.qmd)
+
+[All publications](../../publications.qmd)

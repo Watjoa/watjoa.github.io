@@ -1,0 +1,60 @@
+---
+title: "Software & Resources"
+subtitle: "Open tools for research, data exploration, and scientific discovery"
+lang: en
+---
+
+Alongside my research, I develop digital tools and resources to make 
+statistical analyses, societal data, and scientific knowledge more 
+accessible. These tools are freely available and designed to support 
+researchers, students, and others interested in exploring data and 
+scientific evidence.
+
+## CaviR
+
+*Making statistical analysis and visualization more accessible in R.*
+
+CaviR is an R package developed to facilitate statistical analyses 
+and the communication of research findings. It provides practical 
+functions for conducting multivariate analyses, visualizing interaction 
+effects, and generating correlation tables.
+
+[Explore the R package](https://watjoa.github.io/CaviR-statistics/){.btn .btn-primary}
+
+---
+
+## Societal Needs DataHub
+
+*Exploring the intersection between society and psychological functioning.*
+
+The Societal Needs DataHub is a digital resource for discovering, 
+exploring, and visualizing societal datasets. It aims to facilitate 
+research into how societal conditions relate to people's psychological 
+functioning and well-being.
+
+[Explore the DataHub](https://watjoa.github.io/psyco-datahub/documentation/){.btn .btn-primary}
+[Societal impact](impact.qmd){.btn .btn-outline-primary}
+
+---
+
+## Publication Explorer
+
+*Navigating and organizing scientific knowledge.*
+
+The Publication Explorer is an interactive tool for organizing and 
+exploring scientific publications across thematic categories and 
+publication years. It is designed to facilitate literature exploration 
+and provide a structured overview of scientific contributions.
+
+[Launch the Publication Explorer](https://watjoa.github.io/ReferenceTool/?yMin=1999&yMax=2026&uiLang=en){.btn .btn-primary}
+
+---
+
+## Open science
+
+I believe that scientific progress benefits from transparent, 
+accessible, and reusable research practices. Wherever possible, 
+I make research materials, statistical syntax, and data available 
+alongside my publications.
+
+[Explore my publications](publications.qmd){.btn .btn-outline-primary}

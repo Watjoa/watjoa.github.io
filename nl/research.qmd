@@ -1,0 +1,72 @@
+---
+title: Onderzoek
+lang: nl
+---
+
+::: {.language}
+[English](../research.qmd) · **Nederlands**
+
+:::
+
+Mijn onderzoek vertrekt vanuit de zelfdeterminatietheorie: autonomie, competentie en verbondenheid zijn centrale mechanismen in de relatie tussen maatschappelijke omstandigheden en psychologisch functioneren.
+
+## Thema’s
+- Democratie, bestuur en maatschappelijke dreiging
+- Economische, culturele en sociale omstandigheden
+- Psychologische behoeften, motivatie, emotieregulatie en veerkracht
+- Longitudinale, crossnationale en experimentele methoden
+
+## Projecten en onderzoekslijnen
+Elke pagina bevat een overzicht en toegang tot de bijbehorende open-wetenschapsinformatie.
+
+::: {.tiles}
+::: {.tile}
+### [Global ABC Project](projects/global-abc/index.qmd)
+
+Lopend internationaal samenwerkingsproject
+
+Hoe democratische omstandigheden en maatschappelijke dreigingen samenhangen met psychologische behoeften, mentale gezondheid en bestuursvoorkeuren.
+:::
+::: {.tile}
+### [Pervasive Environments Theory](projects/pet/index.qmd)
+
+Theorieontwikkeling
+
+Een theoretisch kader in ontwikkeling over hoe alomtegenwoordige maatschappelijke omgevingen het psychologisch functioneren beïnvloeden.
+:::
+::: {.tile}
+### [Motivatiebarometer](projects/motivation-barometer/index.qmd)
+
+Longitudinaal onderzoek en opvolging
+
+Motivatie, risicoperceptie, psychologische behoeften en mentale gezondheid tijdens en na COVID-19.
+:::
+::: {.tile}
+### [Zelfmotivatie en emotieregulatie](projects/self-motivation/index.qmd)
+
+Onderzoekslijn
+
+Hoe mensen hun motivatie behouden en emoties integreren bij uitdagende of saaie activiteiten.
+:::
+::: {.tile}
+### [THRIVE](projects/thrive/index.qmd)
+
+Samenwerkingsproject / afrondingsfase
+
+Onderzoek en disseminatie binnen het BELSPO-project THRIVE.
+:::
+::: {.tile}
+### [Democratie en menselijk floreren](projects/democracy/index.qmd)
+
+Onderzoekslijn
+
+Crossnationaal en experimenteel onderzoek naar politieke systemen, autonomie, legitimiteit en welzijn.
+:::
+::: {.tile}
+### [Motivatie in ontwikkeling en relaties](projects/development/index.qmd)
+
+Onderzoekslijn
+
+Behoefteondersteuning, opvoeding, onderwijs, sport en interpersoonlijke contexten.
+:::
+:::

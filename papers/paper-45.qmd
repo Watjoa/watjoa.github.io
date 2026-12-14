@@ -1,0 +1,19 @@
+---
+title: Open-science record 45
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-45.qmd)
+
+:::
+
+Waterschoot, J., Vansteenkiste, M., & Soenens, B. (2019). The effects of experimentally induced choice on elementary school children’s intrinsic motivation: The moderating role of indecisiveness and teacher– student relatedness. *Journal of Experimental Child Psychology, 188*, 104692.
+
+[DOI](https://doi.org/10.1016/j.jecp.2019.104692)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation in development and relationships](../projects/development/open.qmd).

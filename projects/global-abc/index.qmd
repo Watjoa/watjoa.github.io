@@ -1,0 +1,23 @@
+---
+title: Global ABC Project
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../../nl/projects/global-abc/index.qmd)
+
+:::
+
+**Ongoing international collaboration**
+
+How democratic conditions and societal threats relate to psychological needs, mental health and governance preferences.
+
+## Research question
+Which psychological processes are central to this research line, and how do they relate to individual and collective functioning?
+
+## Open science
+[Materials, protocol, R code, data and results](open.qmd)
+
+[All publications](../../publications.qmd)
+
+The project combines measures of perceived democracy, societal threat, personal and collective needs, well-being and governance preferences. Data collection is ongoing; no preliminary participant data are released here.

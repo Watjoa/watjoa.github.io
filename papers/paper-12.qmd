@@ -1,0 +1,19 @@
+---
+title: Open-science record 12
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-12.qmd)
+
+:::
+
+Van Oost, P., Schmitz, M., Klein, O., Brisbois, M., Luminet, O., Morbée, S., Raemdonck, E., Van den Bergh, O., Vansteenkiste, M., Waterschoot, J., & Yzerbyt, V. (2024). When views about alternative medicine, nature and god come in the way of people’s vaccination intentions. *European Journal of Social Psychology, 54(3)*, 767-784.
+
+[DOI](https://doi.org/10.1002/ejsp.3047)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).

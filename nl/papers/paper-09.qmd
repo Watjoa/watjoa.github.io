@@ -1,0 +1,17 @@
+---
+title: Open-wetenschapsfiche 9
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-09.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, M., Waterschoot, J., & Roets, A. (2025). From relatedness frustrated to violent extremism: The mediating role of aggression. *Motivation and Emotion, 50*, 389–402.
+
+[DOI](https://doi.org/10.1007/s11031-025-10140-2)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.

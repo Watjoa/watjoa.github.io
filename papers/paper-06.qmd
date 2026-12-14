@@ -1,0 +1,19 @@
+---
+title: Open-science record 6
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-06.qmd)
+
+:::
+
+Waterschoot, J., Morbée, S., Soenens, B., Pinoy, E., & Vansteenkiste, M. (2026). How to keep oneself motivated when engaging in a boring activity? The differential effects of autonomy- and control-oriented self-motivating strategies. *Motivation Science*. Advance online publication.
+
+[DOI](https://doi.org/10.1037/mot0000423)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Self-motivation and emotion regulation](../projects/self-motivation/open.qmd).

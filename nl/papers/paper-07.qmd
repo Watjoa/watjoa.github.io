@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 7
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-07.qmd) · **Nederlands**
+
+:::
+
+Marsh, H. W., Ryan, R. M., Dicke, T., Pekrun, R., Guo, J., Bradshaw, E., L., Reeve, J., Lüdtke, O., Clarke, T. & Waterschoot, J. (2025). Basic Psychological Needs Under Constrained Autonomy: A Substantive- Methodological Reflection and Analysis of School Leaders’ Needs from a Self-Determination Theory Perspective. *Educational Psychology Review, 37(4)*, Article 113.
+
+[DOI](https://doi.org/10.1007/s10648-025-10079-3)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatie in ontwikkeling en relaties](../projects/development/open.qmd).

@@ -1,0 +1,17 @@
+---
+title: Open-wetenschapsfiche 23
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-23.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Van Oost, P., Vansteenkiste, M., Bribois, M., Schmitz, M., Morbée, S., Klein, O., Luminet, O., Van den Bergh, O., Raemdonck, E., & Yzerbyt, V. (2023). Who is Motivated to Accept a Booster and Annual Dose? A Dimensional and Person-Centered Approach. *Applied Psychology: Health and Well-Being, 15(4)*, 1293-1318.
+
+[DOI](https://doi.org/10.1111/aphw.12437)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.

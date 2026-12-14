@@ -1,0 +1,21 @@
+---
+title: Motivation Barometer
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../../nl/projects/motivation-barometer/index.qmd)
+
+:::
+
+**Longitudinal research and follow-up**
+
+Motivation, risk perception, psychological needs and mental health during and beyond COVID-19.
+
+## Research question
+Which psychological processes are central to this research line, and how do they relate to individual and collective functioning?
+
+## Open science
+[Materials, protocol, R code, data and results](open.qmd)
+
+[All publications](../../publications.qmd)

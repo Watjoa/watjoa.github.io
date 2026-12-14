@@ -1,0 +1,171 @@
+---
+title: "Health Policies can Impact Citizens’ Psychological Needs and Mental Health"
+subtitle: "Evidence from Covid-Safe Health Certifications"
+author: "Joachim Waterschoot, Vincent Yzerbyt, Sofie Morbée, Richard M. Ryan, and Maarten Vansteenkiste"
+lang: en
+toc: true
+toc-title: "On this page"
+page-layout: article
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-02.qmd)
+:::
+
+::: {.paper-info}
+
+**Journal:** *Journal of Health Psychology*
+
+**Year:** 2026
+
+**Status:** Published · Peer-reviewed
+
+[Published article](https://doi.org/10.1177/13591053261497889){.btn .btn-primary}
+
+:::
+
+## About this research
+
+This research examines how governmental health policies 
+relate to citizens' basic psychological needs and mental 
+health, focusing specifically on the implementation of 
+COVID-safe health certifications during the pandemic.
+
+Drawing on Self-Determination Theory, the study contributes 
+to our understanding of how societal policies can shape 
+individual psychological functioning.
+
+## Abstract
+
+*Insert the original abstract here.*
+
+## Open science materials
+
+The following section provides access to the research 
+materials, data, analytical scripts and scientific outputs 
+associated with this publication, where available.
+
+::: {.resource-grid}
+
+::: {.resource-card}
+
+### Manuscript
+
+Read the manuscript or the publicly available preprint.
+
+[Read preprint](paper-01/preprint.pdf){.btn .btn-primary}
+
+:::
+
+::: {.resource-card}
+
+### Data
+
+Access the dataset used for the statistical analyses 
+reported in this publication.
+
+[Download data](paper-01/data.csv){.btn .btn-primary}
+
+:::
+
+::: {.resource-card}
+
+### R syntax
+
+Access the R scripts used for data preparation, 
+statistical analyses and visualizations.
+
+[Download R syntax](paper-01/analysis.R){.btn .btn-primary}
+
+[Preview syntax](paper-01/analysis.qmd){.btn .btn-outline-primary}
+
+:::
+
+::: {.resource-card}
+
+### Research materials
+
+Access the questionnaires, measures and other materials 
+used in this research.
+
+[Download materials](paper-01/materials.pdf){.btn .btn-primary}
+
+:::
+
+::: {.resource-card}
+
+### Supplementary results
+
+Access additional analyses, robustness checks, 
+tables and figures.
+
+[Supplementary results](paper-01/supplement.pdf){.btn .btn-primary}
+
+:::
+
+::: {.resource-card}
+
+### Codebook
+
+Documentation of the variables, response scales 
+and coding procedures.
+
+[Download codebook](paper-01/codebook.pdf){.btn .btn-primary}
+
+:::
+
+:::
+
+## Reproducing the analyses
+
+To reproduce the analyses reported in this publication:
+
+1. Download the dataset and R syntax.
+2. Open the R script in RStudio.
+3. Install the required R packages.
+4. Adjust the file paths if necessary.
+5. Run the analyses.
+
+## Data availability
+
+*Insert the data availability statement here, including 
+any ethical or legal restrictions on data sharing.*
+
+## Preregistration
+
+*Insert the preregistration link or indicate whether 
+the study was preregistered.*
+
+## Citation
+
+Waterschoot, J., Yzerbyt, V., Morbée, S., Ryan, R. M., 
+& Vansteenkiste, M. (2026). Health Policies can Impact 
+Citizens’ Psychological Needs and Mental Health: 
+Evidence from Covid-Safe Health Certifications. 
+*Journal of Health Psychology*. Advance online publication. 
+<https://doi.org/10.1177/13591053261497889>
+
+## Related research
+
+This publication is thematically connected to the 
+[Motivation Barometer](../projects/motivation-barometer/index.qmd).
+
+## Contact
+
+For questions concerning this publication, the dataset 
+or the analytical procedures, please contact 
+[Joachim Waterschoot](mailto:joachim.waterschoot@ugent.be).
+
+::: {.resource-card}
+
+### Data
+
+The dataset is not currently publicly available.
+
+[Not yet available](#){.btn .btn-secondary .disabled aria-disabled="true" tabindex="-1"}
+
+:::
+
+---
+
+[Back to publications](../publications.qmd){.btn .btn-outline-primary}

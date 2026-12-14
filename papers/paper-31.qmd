@@ -1,0 +1,19 @@
+---
+title: Open-science record 31
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-31.qmd)
+
+:::
+
+Morbée, S., Vansteenkiste, M., Waterschoot, J., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., Van Oost, P., & Yzerbyt, V. (2022). The Role of Communication Style and External Motivators in Predicting Vaccination Experiences and Intentions: An Experimental Vignette Study. *Health Communication, 38(13)*, 2894-2903.
+
+[DOI](https://doi.org/10.1080/10410236.2022.2125012)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).

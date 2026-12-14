@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 24
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-24.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Morbée, S., Van den Bergh, O., Yzerbyt, V., Raemdonck, E., Brisbois, M., Schmitz, M., Klein, O., Luminet, O., Van Oost, P., & Vansteenkiste, M. (2023). How the Stringency of the COVID-19 Restrictions Influences Motivation for Adherence and Well-Being: The Critical Role of Proportionality. *International Journal of Health Policy and Management, 12(1)*, 1-13.
+
+[DOI](https://doi.org/10.34172/ijhpm.2023.8021)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

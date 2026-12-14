@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 17
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-17.qmd) · **Nederlands**
+
+:::
+
+Vermote, B., Morbée, S., Soenens, B., Vansteenkiste, M., Waterschoot, J., Beyers, W., & der Kaap-Deeder, V. (2023). How do late adults experience meaning during the COVID-19 lockdown? The role of intrinsic goals. *Journal of Happiness, 24(5)*, 1759-1780.
+
+[DOI](https://doi.org/10.1007/s10902-023-00657-z)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

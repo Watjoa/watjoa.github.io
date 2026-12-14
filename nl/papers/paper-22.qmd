@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 22
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-22.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Yzerbyt, V., Soenens, B., Van den Bergh, O., Morbée, S., Schmitz, M., Van Oost, P., Luminet, O., Klein, O., & Vansteenkiste, M. (2023). How do vaccination intentions change over time? The role of motivational growth. *Health Psychology, 42(2)*, 113–123.
+
+[DOI](https://doi.org/10.1037/hea0001228)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

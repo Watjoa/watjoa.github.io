@@ -1,0 +1,21 @@
+---
+title: Democratie en menselijk floreren
+lang: nl
+---
+
+::: {.language}
+[English](../../../projects/democracy/index.qmd) · **Nederlands**
+
+:::
+
+**Onderzoekslijn**
+
+Crossnationaal en experimenteel onderzoek naar politieke systemen, autonomie, legitimiteit en welzijn.
+
+## Onderzoeksvraag
+Welke psychologische processen staan centraal in deze onderzoekslijn, en hoe hangen zij samen met individueel en collectief functioneren?
+
+## Open wetenschap
+[Materialen, protocol, R-syntax, data en resultaten](open.qmd)
+
+[Alle publicaties](../../publications.qmd)

@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 8
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-08.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Bradshaw, E. L., Duineveld, J., & Ryan, R. M. (2025). The link between perceived group need support and thwarting and personal wellness: The moderating role of identity centrality. *Group Dynamics: Theory, Research, and Practice, 29(4)*, 227-245.
+
+[DOI](https://doi.org/10.1037/gdn0000242)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Pervasive Environments Theory](../projects/pet/open.qmd).

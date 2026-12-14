@@ -1,0 +1,46 @@
+---
+title: Open wetenschap — Pervasive Environments Theory
+lang: nl
+---
+
+::: {.language}
+[English](../../../projects/pet/open.qmd) · **Nederlands**
+
+:::
+
+[Terug naar project](index.qmd)
+
+Een theoretisch kader in ontwikkeling over hoe alomtegenwoordige maatschappelijke omgevingen het psychologisch functioneren beïnvloeden.
+
+Dit is een publiek projectregister. Niet-beschikbare bestanden zijn expliciet aangeduid; er worden geen echte data of analyses gesuggereerd.
+
+## Protocol en preregistratie
+
+Nog niet publiek beschikbaar op deze website.
+
+## Vragenlijsten en materialen
+
+Nog niet publiek beschikbaar op deze website.
+
+## Data en codeboek
+
+Nog niet publiek beschikbaar op deze website.
+
+## R-syntax en reproduceerbaarheid
+
+Nog niet publiek beschikbaar op deze website.
+
+## Preprints en resultaten
+
+Nog niet publiek beschikbaar op deze website.
+
+## Voorbeeld en download
+
+[Illustratieve R-syntax met gesimuleerde data](../../../downloads/example-analysis.R). Geen projectresultaat.
+
+```r
+set.seed(42)
+x <- rnorm(100)
+y <- 0.4*x + rnorm(100)
+summary(lm(y ~ x))
+```

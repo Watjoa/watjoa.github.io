@@ -1,0 +1,21 @@
+---
+title: Motivation in development and relationships
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../../nl/projects/development/index.qmd)
+
+:::
+
+**Research line**
+
+Need support, parenting, education, sport and interpersonal contexts.
+
+## Research question
+Which psychological processes are central to this research line, and how do they relate to individual and collective functioning?
+
+## Open science
+[Materials, protocol, R code, data and results](open.qmd)
+
+[All publications](../../publications.qmd)

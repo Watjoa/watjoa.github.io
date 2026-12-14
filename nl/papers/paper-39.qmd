@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 39
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-39.qmd) · **Nederlands**
+
+:::
+
+Schrooyen, C., Soenens, B., Waterschoot, J., Vermote, B., Morbée, S., Beyers, W., Brenning, K., Dieleman, L., Van der Kaap-Deeder, J., & Vansteenkiste, M. (2021). Parental identity as a resource for parental adaptation during the COVID-19 lockdown. *Journal of Family Psychology, 35(8)*, 1053-1064.
+
+[DOI](https://doi.org/10.1037/fam0000895)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

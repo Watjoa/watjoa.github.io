@@ -1,0 +1,26 @@
+---
+title: Impact
+lang: nl
+---
+
+::: {.language}
+[English](../impact.qmd) · **Nederlands**
+
+:::
+
+## Wetenschap en beleid
+De Motivatiebarometer droeg bij aan wetenschapsgeïnformeerd beleid tijdens COVID-19, met publieke rapporten over motivatie, mentale gezondheid, vaccinatie en overheidscommunicatie. Mijn cv vermeldt 40 publieke rapporten en de Klimaatmonitor (2023).
+
+## Societal Needs DataHub
+Een initiatief om maatschappelijke gegevens toegankelijk en visueel interpreteerbaar te maken. De directe link volgt zodra deze bevestigd is.
+
+## Media en podcasts
+Ook interviews voor Radio 1, Radio 2, Joe FM en regionale televisie.
+
+- [Risicoperceptie — podcast](https://open.spotify.com/episode/2GjCmZTxjONfmgYBNhPNJu?si=b42b1c292a664f25)
+- [De Morgen (2021) — Ruim zeven op de tien studenten willen zich laten vaccineren](https://www.demorgen.be/nieuws/ruim-zeven-op-de-tien-studenten-willen-zich-laten-vaccineren~bf8e38e6/)
+- [Durf Denken (2021) — Gedrag als sleutel om deze crisis te overwinnen](https://www.durfdenken.be/nl/onderzoek-en-maatschappij/gedrag-als-sleutel-om-deze-crisis-te-overwinnen-de-motivatiebarometer-van)
+- [De Standaard (2022) — 80-plussers zijn al aan vijfde vaccinprik toe](https://www.standaard.be/cnt/dmf20220802_95402521)
+- [HLN (2020) — Motivatiecampagne is cruciaal](https://www.hln.be/binnenland/psychologen-motivatiecampagne-is-cruciaal-om-deze-volksmarathon-vol-te-houden~a04c211d/)
+- [Knack (2020) — De quarantaineparadox](https://www.knack.be/nieuws/gezondheid/de-quarantaineparadox-hoe-corona-ons-tijdsbesef-verandert/)
+- [CheckVibes (2026) — Corona was ellendig. Maar ook fantastisch](https://www.checkvibes.be/post/corona-was-ellendig-maar-ook-fantastisch-dit-zijn-vijf-redenen-waarom)

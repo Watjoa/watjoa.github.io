@@ -1,0 +1,31 @@
+<script>
+(function () {
+  const lang = document.documentElement.lang.toLowerCase();
+  const nl = lang.startsWith('nl');
+  const navbar = document.querySelector('#quarto-header .navbar');
+  if (!navbar) return;
+  const labels = {'Home':'Home','Research':'Onderzoek','Publications':'Publicaties','Software & resources':'Software & bronnen','Impact':'Impact','Talks':'Lezingen','Blog':'Blog','Contact':'Contact'};
+  const files = {'Home':'index.html','Research':'research.html','Publications':'publications.html','Software & resources':'software.html','Impact':'impact.html','Talks':'talks.html','Blog':'blog.html','Contact':'contact.html'};
+  const links = Array.from(navbar.querySelectorAll('a[href]'));
+  const home = links.find(a => a.textContent.trim() === 'Home');
+  if (!home) return;
+  const root = new URL('./',home.href);
+  const current = new URL(location.href);
+  const normalize = s => s.replace(/index\.html$/, '').replace(/\/$/, '');
+  for (const a of links) {
+    const label = a.textContent.trim();
+    if (files[label]) {
+      a.href = new URL((nl ? 'nl/' : '') + files[label],root).href;
+      if(nl) { const span = a.querySelector('.menu-text'); if(span) span.textContent=labels[label]; else a.textContent=labels[label]; }
+      const active=normalize(new URL(a.href).pathname)===normalize(current.pathname);
+      a.classList.toggle('active',active); if(active) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    } else if(label === 'NL') {
+      const alternate=document.querySelector('.language a[href]');
+      if(alternate) a.href=alternate.href;
+      const span=a.querySelector('.menu-text'); if(span) span.textContent=nl?'EN':'NL'; else a.textContent=nl?'EN':'NL';
+      a.setAttribute('lang',nl?'en':'nl');
+    }
+  }
+  const brand=navbar.querySelector('a.navbar-brand'); if(brand) brand.href=new URL(nl?'nl/index.html':'index.html',root).href;
+})();
+</script>

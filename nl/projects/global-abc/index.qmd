@@ -1,0 +1,23 @@
+---
+title: Global ABC Project
+lang: nl
+---
+
+::: {.language}
+[English](../../../projects/global-abc/index.qmd) · **Nederlands**
+
+:::
+
+**Lopend internationaal samenwerkingsproject**
+
+Hoe democratische omstandigheden en maatschappelijke dreigingen samenhangen met psychologische behoeften, mentale gezondheid en bestuursvoorkeuren.
+
+## Onderzoeksvraag
+Welke psychologische processen staan centraal in deze onderzoekslijn, en hoe hangen zij samen met individueel en collectief functioneren?
+
+## Open wetenschap
+[Materialen, protocol, R-syntax, data en resultaten](open.qmd)
+
+[Alle publicaties](../../publications.qmd)
+
+Het project combineert vragen over ervaren democratie, maatschappelijke dreiging, persoonlijke en collectieve behoeften, welzijn en bestuursvoorkeuren. De dataverzameling loopt; er worden hier geen voorlopige deelnemersgegevens gepubliceerd.

@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 30
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-30.qmd) · **Nederlands**
+
+:::
+
+Wauters, A., Vervoort, T., Dhondt, K., Soenens, B., Vansteenkiste, M., Morbée, S., Waterschoot, J., Haerynck, F., Vandekerckhove, K., Verhelst, H., Van Aken, S., Raes, A., Schelstraete, P., Vande Walle, J., & Van Hoecke, E. (2022). Mental health outcomes among parents of children with a chronic disease during the COVID-19 pandemic: The role of parental burn-out. *Journal of Pediatric Psychology, 47(4)*, 420-431.
+
+[DOI](https://doi.org/10.1093/jpepsy/jsab129)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

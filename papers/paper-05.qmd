@@ -1,0 +1,19 @@
+---
+title: Open-science record 5
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-05.qmd)
+
+:::
+
+Flamant, N., Soenens, B., Tiemeier, H., Waterschoot, J., & Prinzie, P. (2026). Examining bidirectional associations between overprotective parenting and adolescent problem behaviors: a multiverse analysis. *Journal of Child Psychology and Psychiatry, and Allied Disciplines*, Advance online publication.
+
+[DOI](https://doi.org/10.1111/jcpp.70166)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation in development and relationships](../projects/development/open.qmd).

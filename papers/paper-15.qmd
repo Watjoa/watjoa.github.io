@@ -1,0 +1,19 @@
+---
+title: Open-science record 15
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-15.qmd)
+
+:::
+
+Desimpelaere, E., Soenens, B., Prinzie, P., Waterschoot, J., Vansteenkiste, M., Morbée, S., Schrooyen, C., & De Pauw, S. (2023). Parents’ Stress, Parental Burnout, and Parenting Behavior during the COVID-19 Pandemic: Comparing Parents of Children with and without Complex Care Needs. *Journal of Child Family Studies, 32(12)*, 3681–3696.
+
+[DOI](https://doi.org/10.1007/s10826-023-02702-0)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).

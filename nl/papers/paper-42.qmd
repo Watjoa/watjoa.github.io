@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 42
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-42.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Van der Kaap-Deeder, J., Morbée, S., Soenens, B., & Vansteenkiste, M. (2021). “How to unlock myself from boredom?” The role of mindfulness and a dual awareness-and action-oriented pathway during the COVID-19 lockdown. *Personality and Individual Differences, 175*, 110729.
+
+[DOI](https://doi.org/10.1016/j.paid.2021.110729)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

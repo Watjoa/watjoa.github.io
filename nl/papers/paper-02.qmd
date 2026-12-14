@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 2
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-02.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., Yzerbyt, V., Morbée, S., Ryan, R. M., & Vansteenkiste, M. (2026). Health Policies can Impact Citizens’ Psychological Needs and Mental Health: Evidence from Covid-Safe Health Certifications. *Journal of Health Psychology*. Advance online publication.
+
+[DOI](https://doi.org/10.1177/13591053261497889)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

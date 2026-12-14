@@ -1,0 +1,155 @@
+/* Academic website layout — inherits Bootstrap / Flatly theme tokens. */
+:root {
+  --academic-accent: var(--bs-success, #18bc9c);
+  --academic-accent-text: #117864;
+  --academic-border: var(--bs-border-color, #dee2e6);
+  --academic-muted: var(--bs-secondary-color, #566573);
+  --academic-surface: var(--bs-body-bg, #fff);
+  --academic-heading: var(--bs-primary, #2c3e50);
+}
+
+/* =========================================
+   OPEN SCIENCE RECORDS
+   ========================================= */
+
+.paper-info {
+  background: #ecf0f1;
+  border-left: 4px solid #18bc9c;
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.paper-info p {
+  margin-bottom: 0.6rem;
+}
+
+/* Research materials grid */
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(260px, 1fr)
+  );
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Individual resource cards */
+
+.resource-card {
+  background-color: #f3faf8;
+  border: 1px solid #d5e7e2;
+  border-top: 4px solid #18bc9c;
+  border-radius: 6px;
+  padding: 1.5rem;
+  transition: box-shadow 0.2s ease,
+              transform 0.2s ease;
+}
+
+.resource-card:hover {
+  box-shadow: 0 5px 15px rgba(44, 62, 80, 0.10);
+  transform: translateY(-2px);
+}
+
+.resource-card h3 {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  border-bottom: none;
+}
+
+.resource-card p {
+  font-size: 0.95rem;
+  color: #566573;
+}
+
+.resource-card .btn {
+  margin-top: 0.4rem;
+  margin-right: 0.3rem;
+  font-size: 0.85rem;
+  text-decoration: none !important;
+}
+
+.resource-card .btn-primary {
+  background-color: #2c3e50;
+  border-color: #2c3e50;
+  color: #ffffff !important;
+}
+
+.resource-card .btn-primary:hover {
+  background-color: #18bc9c;
+  border-color: #18bc9c;
+}
+
+@media (max-width: 600px) {
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.hero {
+  padding: clamp(1.5rem, 4vw, 2.8rem) 0 2rem;
+  border-bottom: 1px solid var(--academic-border);
+  margin-bottom: 2rem;
+}
+.hero h2 {
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  max-width: 24ch;
+  line-height: 1.15;
+  color: var(--academic-heading);
+}
+.eyebrow {
+  color: var(--academic-accent-text);
+  text-transform: uppercase;
+  font-size: .8rem;
+  letter-spacing: .12em;
+  font-weight: 700;
+}
+.hero .btn { margin: .2rem .3rem .2rem 0; }
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0;
+}
+.tile, .pub {
+  background: var(--academic-surface);
+  border: 1px solid var(--academic-border);
+  border-radius: var(--bs-border-radius, .375rem);
+  padding: 1.2rem;
+  margin-bottom: .8rem;
+  overflow-wrap: anywhere;
+}
+.tile { border-top: 3px solid var(--academic-accent); margin-bottom: 0; }
+.tile h3, .pub h3 { margin-top: 0; }
+.tile h3 a, .pub h3 a { color: var(--academic-heading); }
+.tile h3 a:hover, .pub h3 a:hover { color: var(--academic-accent-text); }
+.language {
+  font-size: .9rem;
+  border-bottom: 1px solid var(--academic-border);
+  padding-bottom: .65rem;
+  margin-bottom: 1.3rem;
+}
+.language a { margin-right: .9rem; }
+.status { color: var(--academic-muted); font-size: .9rem; }
+/* Use a darker shade of Flatly's turquoise for accessible inline links. */
+#quarto-document-content a:not(.btn):not(.anchorjs-link):not(.nav-link) {
+  color: var(--academic-accent-text);
+  text-underline-offset: 3px;
+}
+#quarto-document-content a:not(.btn):not(.anchorjs-link):hover { color: var(--academic-heading); }
+.navbar { font-size: .9rem; }
+.navbar a { white-space: normal; }
+
+/* Publication cards: soft Flatly tint, turquoise accent and compact actions. */
+.pub { background: #f3faf8; border: 1px solid #d5e7e2; border-left: 4px solid #18bc9c; padding: 1.15rem 1.3rem; box-shadow: 0 2px 6px rgba(44,62,80,.035); }
+.pub > p { margin-bottom: .85rem; }
+.pub-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .75rem; }
+.pub-actions p { display: contents; }
+#quarto-document-content .pub-link { display:inline-block; padding:.28rem .7rem; border:1px solid #a9d8cd; border-radius:.3rem; background:#fff; font-size:.86rem; font-weight:600; text-decoration:none; }
+#quarto-document-content .pub-link:hover { background:#e1f4ef; border-color:#117864; }

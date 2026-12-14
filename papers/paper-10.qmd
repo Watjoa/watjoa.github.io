@@ -1,0 +1,17 @@
+---
+title: Open-science record 10
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-10.qmd)
+
+:::
+
+Vrijders, B. , Weinstein, N., Paulmann, S., Soenens, B., Waterschoot, J., & Vansteenkiste, M. (2025). Your Prosody Matters! The Effect of Controlling Tone of Voice on Listeners’ Experienced Autonomy Frustration, Closeness, and Willingness to Collaborate with the Speaker. *Motivation Science, 11(1)*, 49-66.
+
+[DOI](https://doi.org/10.1037/mot0000357)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.

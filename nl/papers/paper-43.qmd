@@ -1,0 +1,17 @@
+---
+title: Open-wetenschapsfiche 43
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-43.qmd) · **Nederlands**
+
+:::
+
+Waterschoot, J., van der Kaap-Deeder, J., & Vansteenkiste, M. (2020). The role of competence-related attentional bias and resilience in restoring thwarted feelings of competence. *Motivation and Emotion, 44(1)*, 82-98.
+
+[DOI](https://doi.org/10.1007/s11031-019-09776-8)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.

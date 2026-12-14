@@ -1,0 +1,19 @@
+---
+title: Open-science record 33
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-33.qmd)
+
+:::
+
+Morbée, S., Waterschoot, J., Yzerbyt, V., Klein, O., Luminet, O., Schmitz, M., Van den Bergh, O., Van Oost, P., De Craene, S., & Vansteenkiste, M. (2022). Personal and contextual determinants of COVID-19 vaccination intention: a vignette study. *Expert Review of Vaccines, 21(10)*, 1475-1485.
+
+[DOI](https://doi.org/10.1080/14760584.2022.2105212)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).

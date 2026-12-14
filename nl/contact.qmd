@@ -1,0 +1,19 @@
+---
+title: Contact
+lang: nl
+---
+
+::: {.language}
+[English](../contact.qmd) · **Nederlands**
+
+:::
+
+Voor onderzoekssamenwerking, wetenschappelijke vragen, media, lezingen of workshops kan je mij contacteren.
+
+**Joachim Waterschoot**  
+Ghent University · Department of Developmental, Personality and Social Psychology  
+Henri Dunantlaan 2, 9000 Ghent, Belgium
+
+[joachim.waterschoot@ugent.be](mailto:joachim.waterschoot@ugent.be)
+
+[ORCID](https://orcid.org/0000-0003-0845-9310) · [Google Scholar](https://scholar.google.com/citations?user=F-fOgBoAAAAJ) · [GitHub](https://github.com/Watjoa) · [OSF](https://osf.io/user/8ym56) · [LinkedIn](https://www.linkedin.com/in/watjoa/)

@@ -1,0 +1,43 @@
+---
+# title: Joachim Waterschoot
+# subtitle: Postdoctoral researcher · Ghent University · Belgium
+lang: en
+toc: false
+---
+
+::: {.hero}
+::: {.eyebrow}
+:::
+## How societies shape *and are shaped by* human psychology
+
+I am Joachim Waterschoot, postdoctoral researcher at Ghent University (Ghent, Belgium), a motivational psychologist studying the reciprocal relationship between societal systems and human flourishing. My research investigates how societies shape human flourishing, and how human psychology, in turn, shapes society. 
+
+I examine the psychological processes through which political institutions, economic conditions, cultural contexts, and social relationships influence well-being, motivation, and behavior, with basic psychological needs serving as a central explanatory mechanism. My work bridges motivational, social, cultural, and political psychology to understand how societies can enable individuals and communities to thrive in times of both stability and societal change.
+
+[Explore my research](research.qmd){.btn .btn-primary} [Publications](publications.qmd){.btn .btn-outline-primary} [Open science](#open-science){.btn .btn-outline-primary}
+
+[Google Scholar](https://scholar.google.com/citations?user=F-fOgBoAAAAJ) · [ORCID](https://orcid.org/0000-0003-0845-9310) · [GitHub](https://github.com/Watjoa) · [OSF](https://osf.io/user/8ym56)
+:::
+
+## Vision
+I envision a society in which institutions, policies, and communities foster rather than undermine people’s psychological needs, enabling individuals and societies to flourish together. Understanding the reciprocal relationship between societal systems and human psychology is essential for addressing today's global challenges, including democratic backsliding, social inequality, public health crises, and societal polarization.
+
+## Mission
+My mission is to develop an internationally recognized research program that uncovers the psychological mechanisms through which societal structures influence individual and collective functioning. Drawing primarily on Self-Determination Theory while integrating perspectives from social, cultural, and political psychology, I investigate how people respond to changing and threatening societal conditions and how these responses, in turn, shape societies. 
+
+To achieve this, I combine theoretically driven research with methodological innovation, including large-scale cross-national collaborations, longitudinal and experimental designs, and advanced quantitative methods. Ultimately, I aim to generate scientific knowledge that advances psychological theory while informing public policy and helping build societies that promote sustainable motivation, psychological well-being, social cohesion, and democratic resilience.
+
+## Academic trajectory
+
+| Year | Milestone |
+|---|---|
+| 2026 | BOF postdoctoral researcher, Ghent University |
+| 2023 | BELSPO postdoctoral researcher; PhD in Developmental and Motivational Psychology |
+| 2020 | MSc Statistical Data Analysis |
+| 2017 | MSc Experimental and Theoretical Psychology; start of doctoral research |
+
+## Open science {#open-science}
+
+I aim to make my research transparent, accessible and reproducible. My publication records and project pages provide a central location for research materials, R syntax, preregistrations, data access statements and preprints, whenever these can be shared responsibly.
+
+[Explore publication records](publications.qmd) · [Research projects](research.qmd) · [Preprints](preprints.qmd) · [OSF](https://osf.io/user/8ym56)

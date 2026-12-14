@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 28
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-28.qmd) · **Nederlands**
+
+:::
+
+Van Oost, P., Yzerbyt, V., Schmitz, M., Vansteenkiste, M., Luminet, O., Morbée, S., Van den Bergh, O., Waterschoot, J., & Klein, O. (2022). The relation between conspiracism, government trust, and COVID-19 vaccination intentions: The key role of motivation. *Social Science & Medicine, 301*, 114926.
+
+[DOI](https://doi.org/10.1016/j.socscimed.2022.114926)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

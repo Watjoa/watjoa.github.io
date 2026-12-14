@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 44
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-44.qmd) · **Nederlands**
+
+:::
+
+De Muynck, G. J., Soenens, B., Waterschoot, J., Degraeuwe, L., Broek, G. V., & Vansteenkiste, M. (2019). Towards a more refined insight in the critical motivating features of choice: An experimental study among recreational rope skippers. *Psychology of Sport and Exercise, 45*, 101561.
+
+[DOI](https://doi.org/10.1016/j.psychsport.2019.101561)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatie in ontwikkeling en relaties](../projects/development/open.qmd).

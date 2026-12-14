@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 26
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-26.qmd) · **Nederlands**
+
+:::
+
+Morbée, S., Beeckman, M., Loeys, T., Waterschoot, J., Cardon, G., Haerens, L., & Vansteenkiste, M. (2023). A Brief Report on the Reciprocal Associations between Physical Activity and Mental Well-being during the First 9 Weeks of the COVID-19 Lockdown in Belgium. *Mental Health and Physical Activity, 24*, 100500.
+
+[DOI](https://doi.org/10.1016/j.mhpa.2022.100500)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

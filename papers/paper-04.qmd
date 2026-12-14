@@ -1,0 +1,19 @@
+---
+title: Open-science record 4
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-04.qmd)
+
+:::
+
+Waterschoot, J., & Ryan, R. M. (2026). The Impact of Democracy on People’s Well-Being through Enhanced Autonomy: Findings from Three Cross-National Surveys. *Political Psychology, 47*, e70157.
+
+[DOI](https://doi.org/10.1111/pops.70157)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Democracy and human flourishing](../projects/democracy/open.qmd).

@@ -1,0 +1,19 @@
+---
+title: Open-wetenschapsfiche 41
+lang: nl
+---
+
+::: {.language}
+[English](../../papers/paper-41.qmd) · **Nederlands**
+
+:::
+
+Morbée, S., Haerens, L., Waterschoot, J., & Vansteenkiste, M. (2021). Which cyclists manage to cope with the corona crisis in a resilient way? The role of motivational profiles. *International Journal of Sport and Exercise Psychology, 20(4)*, 1049-1067.
+
+[DOI](https://doi.org/10.1080/1612197X.2021.1940241)
+
+## Beschikbaarheid
+
+Er zijn nog geen geverifieerde artikelgebonden materialen, data, scripts of preregistratielinks toegevoegd. De DOI hierboven verwijst naar de publicatie, indien vermeld in het cv.
+
+Verwante onderzoekslijn (thematische koppeling, geen bevestigde databron): [Motivatiebarometer](../projects/motivation-barometer/open.qmd).

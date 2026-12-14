@@ -1,0 +1,19 @@
+---
+title: Open-science record 35
+lang: en
+---
+
+::: {.language}
+**English** · [Nederlands](../nl/papers/paper-35.qmd)
+
+:::
+
+Vermote, B., Waterschoot, J., Morbée, S., Van der Kaap-Deeder, J., Schrooyen, C., Soenens, B., Ryan, R., & Vansteenkiste, M. (2022). Do Psychological Needs Play a Role in Times of Uncertainty? Associations with Well-Being During the COVID-19 Crisis. *Journal of Happiness Studies, 23(1)*, 257–283.
+
+[DOI](https://doi.org/10.1007/s10902-021-00398-x)
+
+## Availability
+
+No verified article-specific materials, data, scripts or registration links have been added. The DOI above links to the publication when supplied in the CV.
+
+Related research line (thematic association, not a confirmed data source): [Motivation Barometer](../projects/motivation-barometer/open.qmd).
